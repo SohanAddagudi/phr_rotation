@@ -37,3 +37,12 @@ position features, pair batches, difference losses, a second backbone). Only the
 is kept. The order of random draws is the same: the unused second readout of the original is still drawn, so a re-run
 on the same cache starts from the same initial weights. The block-9 cache (373 GB) was deleted; re-running needs the
 Enformer pass of `../a_features` first.
+
+## Checked after consolidation (CPU only, nothing written to the data folders)
+
+- The copy row -> window map (`finetune.make_window_map`) is identical to the one the stored run used.
+- Built with the run's seed, the network has the same initial weights as the original code's network (every
+  adapter and readout tensor identical), and the same list of trainable adapter parameters (122,880).
+- The stored `adapters_f0.pt` loads into the new network; with it, the adapted embedding and the readout output of a
+  test input are identical between the original and the new code, for both strands.
+- Not checked: a training run. Same data and seed should give the stored `z_f<k>` up to GPU rounding.

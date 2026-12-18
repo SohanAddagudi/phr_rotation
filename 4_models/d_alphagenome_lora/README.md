@@ -51,3 +51,16 @@ their outputs are the stored files in `<data>/runs/iter6_v6_lcl/unfreeze`, `<dat
 - `f0_tables.npz` as stored holds the evaluation categories that existed when it was made; a rebuilt table also holds
   the categories added to `lib/bench.py` later (they only add columns to the training monitor).
 - Re-running `glm_xfit.py` overwrites the `f<k>_eta*.npy` and `f<k>_xfit*` files of `ag-glm-nb`.
+
+## Checked after consolidation (CPU only, nothing written to the data folders)
+
+- `01_tables.py`: the rebuilt `rows_map.npz` is identical to the stored one, and its features agree with the stored
+  feature matrix (600 rows, r 1.00000). All 71 arrays of the stored `f0_tables.npz` are rebuilt identically.
+- `02_train.py`, everything before the model is built: 42,214 training windows, 25,835 monitor pair rows in 450
+  windows, and the frozen readout's training losses equal the stored `config.json` to the last digit.
+- `03_predict.py` on one validation window, on CPU: without adapters it gives the stored `pred/frozen_*` values
+  (largest difference 0.002 on the link scale); with the stored `best.npz` it gives the stored `pred/best_*` values
+  (largest difference 0.001; the adapters move these rows by 0.10). The 54 adapted maps of `agft.lora_targets` are
+  the modules of the stored checkpoint (2,626,560 parameters).
+- `04_score.py` on the stored predictions writes a `f0_val.parquet` identical to the stored one.
+- Not checked: `glm_xfit.py` (needs a GPU and would overwrite the stored files) and a training run.

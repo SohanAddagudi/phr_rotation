@@ -91,6 +91,9 @@ every build intermediate of dataset 6.0.0 (Fiber-seq read slices, per-split trut
 say for each step whether it runs from the kept data or first needs such an intermediate rebuilt. All raw inputs are
 public (HPRC assemblies, Fiber-seq and long-read RNA of the 25 cell lines, CHM13 tracks); nothing was measured here.
 
+Manifest and config files inside the data folders (`manifest.json`, `metadata.v6.0.0.json`, run `config.*`) are records
+written when the data were made: paths in them name the rotation's working folders, which no longer exist.
+
 ## Environments
 
 `envs/*.yml` are exports of the conda environments the code ran in (`conda env create -f envs/<name>.yml`).
@@ -134,7 +137,11 @@ possible without repeating the GPU passes. Re-running reproduced the stored resu
 - `5_why`: every CPU step was re-run; all tables are identical to the stored ones, or agree to the last printed
   digit. The three AlphaGenome scripts were checked on sample inputs: recomputed embeddings match the stored ones
   (r = 1.000).
-- Not re-run (checked statically only: they compile, import and resolve their paths): the build of dataset 6.0.0
-  (`3_benchmark/a_dataset`), steps 2-4 of `b_subset`, the embedding passes and the two LoRA fine-tunings
-  (`4_models/a_features`, `b_enformer_lora`, `d_alphagenome_lora`), the Enformer / Borzoi predictions of
-  `2_first_test`, and the full AlphaGenome runs and the hg38 mapping of `5_why` (steps 21, 23, 32, 50).
+- Not re-run: the GPU passes and long builds. For the embedding passes and the two LoRA fine-tunings
+  (`4_models/a_features`, `b_enformer_lora`, `d_alphagenome_lora`) the parts that run on a CPU were checked against
+  the stored files (job tables, feature rows, PCA, head weights, adapter outputs, training tables and the merged
+  predictions all reproduce; details in their READMEs). The build of dataset 6.0.0 (`3_benchmark/a_dataset`) and
+  steps 2-4 of `b_subset` were checked statically only (they compile, import and resolve their paths). Also not
+  re-run: the Enformer / Borzoi predictions of `2_first_test`, and the full AlphaGenome runs and the minimap2
+  alignments to hg38 of `5_why` (steps 21, 23, 32, and the `anchors` / `map` parts of step 50; its `place` part was
+  re-run and reproduces the stored table).

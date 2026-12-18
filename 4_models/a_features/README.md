@@ -34,7 +34,7 @@ features serves both subsets.
 
 `bash run.sh enformer | alphagenome | heads` runs the steps in order. `feat_config.py` holds every constant,
 `windows.py` the regions and the map from copies to stored bins. Everything under `work/` is a regenerable
-intermediate; the stored `work/` folders were deleted after the features were made.
+intermediate: the raw passes and the block-9 cache of the stored files were not kept.
 
 ## Settings of the stored files
 
@@ -62,3 +62,20 @@ intermediate; the stored `work/` folders were deleted after the features were ma
   (embedding + block-9 cache) that made the stored files is kept.
 - Options and backbones that the stored files did not use (Borzoi, ChromBPNet, masked inputs, earlier layers,
   per-shift AlphaGenome views) are not here.
+
+## Checked after consolidation (CPU only, nothing written to the data folders)
+
+- `jobs`: both job tables rebuilt in memory are identical to the stored `jobs.tsv` files.
+- Enformer pass, two windows on CPU: the split forward pass (layers below block 9, then blocks 9-10) equals the
+  model's own forward pass exactly, and agrees with the raw pass that made the stored files (r 0.9999; CPU float32
+  against GPU bfloat16).
+- Enformer features, 4,500 rows: rebuilt from that raw pass with the stored PCA, 99.6% of the values equal the stored
+  `views.f16.npy` exactly, the rest differ by one float16 step.
+- AlphaGenome pass: on a 131 kb test input on CPU, the trunk-only forward pass gives exactly the embedding of the
+  original pass (trunk + decoder + heads).
+- AlphaGenome features, 4,500 rows: rebuilt from the raw pass, identical to the per-copy features the stored files
+  were made from and to the stored `agraw.f16.npy`; `agpc.f16.npy` within 0.002.
+- Head weights: recomputed from the checkpoint into a scratch folder, identical to the stored files.
+- AlphaGenome PCA refit from the per-copy features (`alphagenome_features.fit_pca`): mean, sd and singular values
+  identical to the stored `agpca.npz`, components equal to 1e-9.
+- Not checked: the full GPU passes, and refitting the Enformer PCA from scratch.

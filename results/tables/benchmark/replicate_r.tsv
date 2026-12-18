@@ -1,0 +1,12 @@
+set	rows	families	replicate_r
+FIRE pooled, active	73529	1343	0.4381
+FIRE pooled, all	574884	1970	0.0773
+FIRE single	859061	3619	0.0287
+FIRE all (hybrid)	1433945	4014	0.0331
+RNA pooled	495526	1892	0.8044
+RNA single	780079	3534	0.9064
+RNA all (hybrid)	1275605	3887	0.8997
+normal pairs pooled, active	46138	2723	0.8506
+normal pairs pooled, all	345220	3193	0.5706
+normal pairs single	756695	5801	0.1454
+normal pairs all	1101915	6766	0.2269

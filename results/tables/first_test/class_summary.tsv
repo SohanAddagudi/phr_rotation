@@ -1,0 +1,9 @@
+model	class	n_regions	n_scored	median	ci_lo	ci_hi
+enformer	ordinary	145	145	0.6005	0.56633	0.62337
+enformer	subtelomere	144	144	0.51585	0.38915	0.61592
+enformer	segdup	145	145	0.46118	0.39922	0.49886
+enformer	PH	29	29	0.44908	0.37048	0.52436
+borzoi	ordinary	145	145	0.59954	0.55655	0.61965
+borzoi	subtelomere	144	144	0.53119	0.39923	0.6092
+borzoi	segdup	145	145	0.43537	0.39161	0.46679
+borzoi	PH	29	29	0.45746	0.41451	0.50087

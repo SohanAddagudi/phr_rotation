@@ -1,0 +1,15 @@
+group	measure	value	n
+PHR	pairs (one person's two copies)	1785.00000	
+PHR	families	64.00000	
+PHR	benchmark bins	26377.00000	
+PHR	benchmark bin families	64.00000	
+PHR	pairs of copies: same chromosome, < 1 Mb apart	0.00489	409.00000
+PHR	pairs of copies: same chromosome, >= 1 Mb apart	0.04156	409.00000
+PHR	pairs of copies: different chromosomes	0.95355	409.00000
+SD	pairs (one person's two copies)	6615.00000	
+SD	families	1192.00000	
+SD	benchmark bins	175536.00000	
+SD	benchmark bin families	1319.00000	
+SD	pairs of copies: same chromosome, < 1 Mb apart	0.46928	2116.00000
+SD	pairs of copies: same chromosome, >= 1 Mb apart	0.28450	2116.00000
+SD	pairs of copies: different chromosomes	0.24622	2116.00000

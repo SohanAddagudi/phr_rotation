@@ -1,0 +1,4 @@
+cls	bins	haplotypes	share_in_place	share_elsewhere	share_absent	share_flanks_disagree	share_no_anchor	in_place_identical_512	in_place_diff_median	elsewhere_best_identity_median	elsewhere_other_chromosome	elsewhere_within_500kb_of_end
+PHR	60000	50	0.8113	0.1820	0.0014	0.0053	0.0000	0.2915	2.0000	0.9983	0.9781	0.9296
+SD	60000	50	0.8587	0.0716	0.0025	0.0633	0.0039	0.2531	2.0000	0.9983	0.0801	0.0040
+unique	48390	50	0.9906	0.0033	0.0022	0.0032	0.0007	0.3978	1.0000	0.9670	0.4528	0.1509

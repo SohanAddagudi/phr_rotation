@@ -1,0 +1,51 @@
+genome	individual	tier	haplotypes	platform	include	order	reason
+CHM13	CHM13	R	1	PacBio (FIRE broadly-consented)	True	0	reproduction; paralogous pairs only
+HG002	HG002	R	1,2	PacBio (HPRCv2 deep)	True	1	reproduction; paralogous + allelic
+HG01123	HG01123	N1	1,2	PacBio (HG01123_PS00971_PacBio)	True	2	N1 PacBio FIRE
+HG01258	HG01258	N1	1,2	PacBio (HG01258_PS00972_PacBio)	True	3	N1 PacBio FIRE
+HG01358	HG01358	N1	1,2	PacBio (HG01358_PS00973_PacBio)	True	4	N1 PacBio FIRE
+HG01361	HG01361	N1	1,2	PacBio (HG01361_PS00974_PacBio)	False	5	N1 PacBio FIRE; DEFERRED: run scope limited to 6 people (user, 2026-10-06)
+HG01891	HG01891	N1	1,2	PacBio (HG01891_PS00975_PacBio)	False	6	N1 PacBio FIRE; DEFERRED: run scope limited to 6 people (user, 2026-10-06)
+HG02071	HG02071	N1	1,2	PacBio (HG02071_PS00976_PacBio)	False	7	N1 PacBio FIRE; DEFERRED: run scope limited to 6 people (user, 2026-10-06)
+HG02074	HG02074	N1	1,2	PacBio (HG02074_PS00977_PacBio)	False	8	N1 PacBio FIRE; DEFERRED: run scope limited to 6 people (user, 2026-10-06)
+HG02132	HG02132	N1	1,2	PacBio (HG02132_PS00978_PacBio)	False	9	N1 PacBio FIRE; DEFERRED: run scope limited to 6 people (user, 2026-10-06)
+HG02135	HG02135	N1	1,2	PacBio (HG02135_PS00979_PacBio)	False	10	N1 PacBio FIRE; DEFERRED: run scope limited to 6 people (user, 2026-10-06)
+HG02257	HG02257	N1	1,2	PacBio (HG02257_PS00980_PacBio)	False	11	N1 PacBio FIRE; DEFERRED: run scope limited to 6 people (user, 2026-10-06)
+HG02486	HG02486	N1	1,2	PacBio (HG02486_PS00981_PacBio)	False	12	N1 PacBio FIRE; DEFERRED: run scope limited to 6 people (user, 2026-10-06)
+HG02559	HG02559	N1	1,2	PacBio (HG02559_PS00982_PacBio)	False	13	N1 PacBio FIRE; DEFERRED: run scope limited to 6 people (user, 2026-10-06)
+HG02572	HG02572	N1	1,2	PacBio (HG02572_PS00983_PacBio)	False	14	N1 PacBio FIRE; DEFERRED: run scope limited to 6 people (user, 2026-10-06)
+HG02717	HG02717	N1	1,2	PacBio (HG02717_PS00984_PacBio)	False	15	N1 PacBio FIRE; DEFERRED: run scope limited to 6 people (user, 2026-10-06)
+HG02886	HG02886	N1	1,2	PacBio (HG02886_PS00985_PacBio)	False	16	N1 PacBio FIRE; DEFERRED: run scope limited to 6 people (user, 2026-10-06)
+HG03516	HG03516	N1	1,2	PacBio (HG03516_PS00986_PacBio)	True	17	N1 PacBio FIRE; also matched ATAC/RNA/WGBS short reads
+HG03804	HG03804	N1	1,2	PacBio (HG03804_PS00987_PacBio)	False	18	N1 PacBio FIRE; DEFERRED: run scope limited to 6 people (user, 2026-10-06)
+HG03942	HG03942	N1	1,2	PacBio (HG03942_PS00988_PacBio)	False	19	N1 PacBio FIRE; DEFERRED: run scope limited to 6 people (user, 2026-10-06)
+HG04160	HG04160	N1	1,2	PacBio (HG04160_PS00989_PacBio)	False	20	N1 PacBio FIRE; DEFERRED: run scope limited to 6 people (user, 2026-10-06)
+HG04187	HG04187	N1	1,2	PacBio (HG04187_PS00990_PacBio)	False	21	N1 PacBio FIRE; DEFERRED: run scope limited to 6 people (user, 2026-10-06)
+HG00621	HG00621	N2	1,2	ONT (HG00621_PS00992_ONT)	False	22	N2 LCL with matched short reads; DEFERRED: run scope limited to 6 people (user, 2026-10-06); also matched ATAC/RNA/WGBS short reads
+HG00741	HG00741	N2	1,2	ONT (HG00741_PS00995_ONT)	False	23	N2 LCL with matched short reads; DEFERRED: run scope limited to 6 people (user, 2026-10-06); also matched ATAC/RNA/WGBS short reads
+HG01952	HG01952	N2	1,2	ONT (HG01952_PS01002_ONT)	False	24	N2 LCL with matched short reads; DEFERRED: run scope limited to 6 people (user, 2026-10-06); also matched ATAC/RNA/WGBS short reads
+HG01978	HG01978	N2	1,2	ONT (HG01978_PS01003_ONT)	False	25	N2 LCL with matched short reads; DEFERRED: run scope limited to 6 people (user, 2026-10-06); also matched ATAC/RNA/WGBS short reads
+HG00438	HG00438	N3	1,2	ONT (HG00438_PS00991_ONT)	False	26	N3 ONT-only FIRE; DEFERRED: run scope limited to 6 people (user, 2026-10-06)
+HG00673	HG00673	N3	1,2	ONT (HG00673_PS00993_ONT)	False	27	N3 ONT-only FIRE; DEFERRED: run scope limited to 6 people (user, 2026-10-06)
+HG00735	HG00735	N3	1,2	ONT (HG00735_PS00994_ONT)	False	28	N3 ONT-only FIRE; DEFERRED: run scope limited to 6 people (user, 2026-10-06)
+HG01071	HG01071	N3	1,2	ONT (HG01071_PS00996_ONT)	False	29	N3 ONT-only FIRE; DEFERRED: run scope limited to 6 people (user, 2026-10-06)
+HG01106	HG01106	N3	1,2	ONT (HG01106_PS00997_ONT)	False	30	N3 ONT-only FIRE; DEFERRED: run scope limited to 6 people (user, 2026-10-06)
+HG01175	HG01175	N3	1,2	ONT (HG01175_PS00998_ONT)	False	31	N3 ONT-only FIRE; DEFERRED: run scope limited to 6 people (user, 2026-10-06)
+HG01928	HG01928	N3	1,2	ONT (HG01928_PS01001_ONT)	False	32	N3 ONT-only FIRE; DEFERRED: run scope limited to 6 people (user, 2026-10-06)
+HG02148	HG02148	N3	1,2	ONT (HG02148_PS01004_ONT)	False	33	N3 ONT-only FIRE; DEFERRED: run scope limited to 6 people (user, 2026-10-06)
+HG02622	HG02622	N3	1,2	ONT (HG02622_PS01008_ONT)	False	34	N3 ONT-only FIRE; DEFERRED: run scope limited to 6 people (user, 2026-10-06)
+HG02630	HG02630	N3	1,2	ONT (HG02630_PS01009_ONT)	False	35	N3 ONT-only FIRE; DEFERRED: run scope limited to 6 people (user, 2026-10-06)
+HG03453	HG03453	N3	1,2	ONT (HG03453_PS01010_ONT)	False	36	N3 ONT-only FIRE; DEFERRED: run scope limited to 6 people (user, 2026-10-06)
+HG03540	HG03540	N3	1,2	ONT (HG03540_PS01011_ONT)	False	37	N3 ONT-only FIRE; DEFERRED: run scope limited to 6 people (user, 2026-10-06)
+HG03579	HG03579	N3	1,2	ONT (HG03579_PS01012_ONT)	False	38	N3 ONT-only FIRE; DEFERRED: run scope limited to 6 people (user, 2026-10-06)
+HG04157	HG04157	N3	1,2	ONT (HG04157_PS01013_ONT)	False	39	N3 ONT-only FIRE; DEFERRED: run scope limited to 6 people (user, 2026-10-06)
+NA19185.1	NA19185	B	1	none (borrowed ENCODE reads)	True	40	Claim 1 robustness only (borrowed truth)
+HG03516.1	HG03516	B	1	none (borrowed ENCODE reads)	True	41	Claim 1 robustness only (borrowed truth)
+HG01109.2	HG01109	B	2	none (borrowed ENCODE reads)	True	42	Claim 1 robustness only (borrowed truth)
+HG01081.1	HG01081	B	1	none (borrowed ENCODE reads)	True	43	Claim 1 robustness only (borrowed truth)
+HG00423.2	HG00423	B	2	none (borrowed ENCODE reads)	True	44	Claim 1 robustness only (borrowed truth)
+HG00658.2	HG00658	B	2	none (borrowed ENCODE reads)	True	45	Claim 1 robustness only (borrowed truth)
+NA20799.2	NA20799	B	2	none (borrowed ENCODE reads)	True	46	Claim 1 robustness only (borrowed truth)
+HG00320.2	HG00320	B	2	none (borrowed ENCODE reads)	True	47	Claim 1 robustness only (borrowed truth)
+NA21110.2	NA21110	B	2	none (borrowed ENCODE reads)	True	48	Claim 1 robustness only (borrowed truth)
+HG04228.2	HG04228	B	2	none (borrowed ENCODE reads)	True	49	Claim 1 robustness only (borrowed truth)

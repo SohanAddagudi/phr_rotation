@@ -1,0 +1,5 @@
+natural inputs against the benchmark's stored predictions (one centred window here, two shifted windows and pooled haplotypes there): r of the recomputed with the stored predicted FIRE difference 0.986; RNA 0.976 (1099 loci)
+   SD: r 0.956 (n = 350); r of recomputed D with the measured difference 0.442, stored 0.459
+   PHR: r 0.956 (n = 249); r of recomputed D with the measured difference 0.537, stored 0.544
+   allelic: r 0.908 (n = 250); r of recomputed D with the measured difference 0.067, stored 0.099
+   normal: r 0.996 (n = 250); r of recomputed D with the measured difference 0.881, stored 0.884

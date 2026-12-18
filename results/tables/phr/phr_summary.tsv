@@ -1,0 +1,13 @@
+quantity	value
+assemblies	465.0
+assembled chromosome ends	18826.0
+ends with a PHR	15668.0
+share of ends with a PHR	0.8323
+chromosome arms with a PHR in any assembly	41.0
+chromosome arms in the table	48.0
+PHR length kb, min	5.0
+PHR length kb, median	105.0
+PHR length kb, mean	143.8
+PHR length kb, max	500.0
+arms with a PHR per assembly, median	34.0
+PHR sequence per assembly Mb, median	4.84

@@ -1,0 +1,1185 @@
+assay	weighting	group	quantity	ms	ms_lo	ms_hi	units	families	rms
+fire	family	paralogs	observed	18.902	16.973	21.182	201913	1367	4.3476
+fire	family	paralogs	within	3.6301	2.2212	5.3499	201913	1367	1.9053
+fire	family	paralogs	shared	2.1477	1.6067	2.8041	201913	1367	1.4655
+fire	family	paralogs	individual	1.4824	0.25591	2.9481	201913	1367	1.2175
+fire	family	paralogs	share_shared	0.59163	0.41288	0.88408	201913	1367	0.76917
+fire	family	paralogs	share_signal_single_person	0.19205	0.13005	0.25819	201913	1367	0.43823
+fire	family	paralogs	between_people	1.5718	0.80443	2.3786	135674	1367	1.2537
+fire	family	paralogs	ratio_people_to_copies	0.37746	0.14021	0.80924	135674	1367	0.61438
+fire	family	paralogs	between_people_phase_matched	3.462	0.53386	8.027	68273	1367	1.8606
+fire	family	paralogs	ratio_people_to_copies_phase_matched	0.61244	0.091969	1.7295	68273	1367	0.78259
+fire	family	paralogs	between_people_owner	3.5445	2.5233	4.6831	201913	1367	1.8827
+fire	family	paralogs	ratio_people_to_copies_owner	0.97641	0.67559	1.5339	201913	1367	0.98814
+fire	family	paralogs	observed_person	15.501	14.14	17.098	201913	1367	3.9371
+fire	family	SD	observed	18.333	16.422	20.685	175536	1319	4.2818
+fire	family	SD	within	3.3004	1.8587	5.152	175536	1319	1.8167
+fire	family	SD	shared	2.0073	1.4796	2.6671	175536	1319	1.4168
+fire	family	SD	individual	1.2931	0.089924	2.8355	175536	1319	1.1371
+fire	family	SD	share_shared	0.60821	0.41349	0.94895	175536	1319	0.77988
+fire	family	SD	share_signal_single_person	0.18002	0.11153	0.24971	175536	1319	0.42429
+fire	family	SD	between_people	1.3742	0.60547	2.1829	118816	1319	1.1723
+fire	family	SD	ratio_people_to_copies	0.3479	0.10638	0.81515	118816	1319	0.58983
+fire	family	SD	between_people_phase_matched	1.5235	0.27767	3.0829	60304	1319	1.2343
+fire	family	SD	ratio_people_to_copies_phase_matched	0.29347	0.040884	0.97277	60304	1319	0.54173
+fire	family	SD	between_people_owner	3.3031	2.3196	4.4448	175536	1319	1.8174
+fire	family	SD	ratio_people_to_copies_owner	1.0008	0.66473	1.68	175536	1319	1.0004
+fire	family	SD	observed_person	15.117	13.8	16.674	175536	1319	3.8881
+fire	family	PHR	observed	29.9	17.521	44.025	26377	64	5.4681
+fire	family	PHR	within	9.8453	2.105	19.69	26377	64	3.1377
+fire	family	PHR	shared	4.6935	0.52114	11.065	26377	64	2.1664
+fire	family	PHR	individual	5.1519	-0.51114	13.558	26377	64	2.2698
+fire	family	PHR	share_shared	0.47672	0.097877	1.1134	26377	64	0.69045
+fire	family	PHR	share_signal_single_person	0.32927	0.10577	0.46655	26377	64	0.57382
+fire	family	PHR	between_people	5.1119	1.1862	9.6712	16858	64	2.261
+fire	family	PHR	ratio_people_to_copies	0.69245	0.28696	1.7651	16858	64	0.83214
+fire	family	PHR	between_people_phase_matched	34.124	0.011287	105.85	7969	64	5.8416
+fire	family	PHR	ratio_people_to_copies_phase_matched	2.8317	0.003379	5.8757	7969	64	1.6828
+fire	family	PHR	between_people_owner	7.8732	1.4751	15.599	26377	64	2.8059
+fire	family	PHR	ratio_people_to_copies_owner	0.79969	0.35337	1.7562	26377	64	0.89425
+fire	family	PHR	observed_person	22.078	13.502	32.466	26377	64	4.6987
+fire	family	PHR only	observed	31.984	15.179	50.768	10492	45	5.6554
+fire	family	PHR only	within	12.488	1.7889	26.452	10492	45	3.5338
+fire	family	PHR only	shared	5.7124	0.081496	15.035	10492	45	2.3901
+fire	family	PHR only	individual	6.7756	-0.32344	18.086	10492	45	2.603
+fire	family	PHR only	share_shared	0.45743	0.010232	1.0367	10492	45	0.67634
+fire	family	PHR only	share_signal_single_person	0.39045	0.097399	0.54653	10492	45	0.62486
+fire	family	PHR only	between_people	5.6583	0.99622	12.373	5400	45	2.3787
+fire	family	PHR only	ratio_people_to_copies	0.58052	0.20332	1.5876	5400	45	0.76192
+fire	family	PHR only	between_people_phase_matched	62.021	-0.48139	198.79	2683	45	7.8753
+fire	family	PHR only	ratio_people_to_copies_phase_matched	3.5595	-0.051449	5.8708	2683	45	1.8867
+fire	family	PHR only	between_people_owner	9.31	1.0067	19.279	10492	45	3.0512
+fire	family	PHR only	ratio_people_to_copies_owner	0.74552	0.229	2.0128	10492	45	0.86344
+fire	family	PHR only	observed_person	22.554	12.126	36.275	10492	45	4.7491
+fire	family	PHR_SD	observed	21.264	13.467	32.598	15885	40	4.6113
+fire	family	PHR_SD	within	4.2458	-0.95239	10.487	15885	40	2.0605
+fire	family	PHR_SD	shared	2.0385	0.74218	3.7553	15885	40	1.4278
+fire	family	PHR_SD	individual	2.2072	-2.2368	7.1703	15885	40	1.4857
+fire	family	PHR_SD	share_shared	0.48013	-1.8828	3.6449	15885	40	0.69292
+fire	family	PHR_SD	share_signal_single_person	0.19967	-0.065558	0.35214	15885	40	0.44684
+fire	family	PHR_SD	between_people	3.0451	0.50041	7.1718	11458	40	1.745
+fire	family	PHR_SD	ratio_people_to_copies	1.3018	-7.3963	8.514	11458	40	1.141
+fire	family	PHR_SD	between_people_phase_matched	1.2821	-1.4695	4.0424	5286	40	1.1323
+fire	family	PHR_SD	ratio_people_to_copies_phase_matched	0.32292	-0.88016	2.2068	5286	40	0.56826
+fire	family	PHR_SD	between_people_owner	3.0939	0.16705	6.8372	15885	40	1.7589
+fire	family	PHR_SD	ratio_people_to_copies_owner	0.72869	-1.7257	3.7951	15885	40	0.85364
+fire	family	PHR_SD	observed_person	16.735	10.86	25.729	15885	40	4.0909
+fire	family	paralogs, active	observed	59.497	54.815	64.758	25657	928	7.7134
+fire	family	paralogs, active	within	16.662	12.344	21.374	25657	928	4.0819
+fire	family	paralogs, active	shared	11.349	9.3336	13.842	25657	928	3.3689
+fire	family	paralogs, active	individual	5.3124	1.8258	9.0209	25657	928	2.3049
+fire	family	paralogs, active	share_shared	0.68116	0.55651	0.86277	25657	928	0.82533
+fire	family	paralogs, active	share_signal_single_person	0.28005	0.22393	0.33213	25657	928	0.52919
+fire	family	paralogs, active	between_people	10.36	7.9479	13.423	17161	928	3.2187
+fire	family	paralogs, active	ratio_people_to_copies	0.5866	0.4145	0.8244	17161	928	0.7659
+fire	family	paralogs, active	between_people_phase_matched	11.459	6.2147	19.221	9154	928	3.385
+fire	family	paralogs, active	ratio_people_to_copies_phase_matched	0.59394	0.29231	1.0549	9154	928	0.77068
+fire	family	paralogs, active	between_people_owner	15.737	12.273	19.607	25657	928	3.967
+fire	family	paralogs, active	ratio_people_to_copies_owner	0.94452	0.70932	1.297	25657	928	0.97187
+fire	family	paralogs, active	observed_person	49.202	45.781	52.954	25657	928	7.0144
+fire	family	SD, active	observed	58.196	53.357	63.864	21766	894	7.6286
+fire	family	SD, active	within	15.787	11.442	20.568	21766	894	3.9733
+fire	family	SD, active	shared	10.955	8.8641	13.291	21766	894	3.3099
+fire	family	SD, active	individual	4.8319	1.2643	8.5979	21766	894	2.1982
+fire	family	SD, active	share_shared	0.69393	0.55931	0.89256	21766	894	0.83303
+fire	family	SD, active	share_signal_single_person	0.27127	0.21286	0.32752	21766	894	0.52084
+fire	family	SD, active	between_people	9.9866	7.5281	13.013	14794	894	3.1602
+fire	family	SD, active	ratio_people_to_copies	0.58794	0.40592	0.85254	14794	894	0.76678
+fire	family	SD, active	between_people_phase_matched	8.6871	5.2151	12.494	7926	894	2.9474
+fire	family	SD, active	ratio_people_to_copies_phase_matched	0.47502	0.25903	0.8137	7926	894	0.68922
+fire	family	SD, active	between_people_owner	15.27	11.866	19.356	21766	894	3.9077
+fire	family	SD, active	ratio_people_to_copies_owner	0.96724	0.72314	1.3676	21766	894	0.98348
+fire	family	SD, active	observed_person	48.436	44.975	52.156	21766	894	6.9596
+fire	family	PHR, active	observed	80.478	54.373	111.08	3891	46	8.971
+fire	family	PHR, active	within	30.94	11.389	54.771	3891	46	5.5624
+fire	family	PHR, active	shared	17.88	5.1018	38.033	3891	46	4.2285
+fire	family	PHR, active	individual	13.06	1.2923	30.157	3891	46	3.6138
+fire	family	PHR, active	share_shared	0.5779	0.24854	0.94509	3891	46	0.7602
+fire	family	PHR, active	share_signal_single_person	0.38445	0.20531	0.5057	3891	46	0.62004
+fire	family	PHR, active	between_people	15.538	6.6934	24.709	2367	46	3.9418
+fire	family	PHR, active	ratio_people_to_copies	0.57401	0.29111	1.2499	2367	46	0.75763
+fire	family	PHR, active	between_people_phase_matched	51.413	-1.3297	158.26	1228	46	7.1703
+fire	family	PHR, active	ratio_people_to_copies_phase_matched	1.567	-0.13399	4.2623	1228	46	1.2518
+fire	family	PHR, active	between_people_owner	21.872	8.1876	37.734	3891	46	4.6768
+fire	family	PHR, active	ratio_people_to_copies_owner	0.70691	0.36667	1.3146	3891	46	0.84078
+fire	family	PHR, active	observed_person	61.186	42.001	89.101	3891	46	7.8221
+fire	family	identity < 96%	observed	18.289	14.477	22.625	22718	427	4.2766
+fire	family	identity < 96%	within	3.9799	0.90661	7.745	22718	427	1.995
+fire	family	identity < 96%	shared	2.7599	1.6554	4.251	22718	427	1.6613
+fire	family	identity < 96%	individual	1.22	-1.2913	4.3303	22718	427	1.1045
+fire	family	identity < 96%	share_shared	0.69345	0.37912	2.2859	22718	427	0.83274
+fire	family	identity < 96%	share_signal_single_person	0.21761	0.061644	0.34061	22718	427	0.46649
+fire	family	identity < 96%	between_people	0.68362	-0.65143	2.3719	12686	427	0.82681
+fire	family	identity < 96%	ratio_people_to_copies	0.20752	-0.80702	0.54153	12686	427	0.45554
+fire	family	identity < 96%	between_people_phase_matched	-0.066041	-1.7834	2.1325	8021	427	0
+fire	family	identity < 96%	ratio_people_to_copies_phase_matched	-0.014913	-0.90151	0.36649	8021	427	0
+fire	family	identity < 96%	between_people_owner	2.8139	0.69508	5.5027	22718	427	1.6775
+fire	family	identity < 96%	ratio_people_to_copies_owner	0.70702	0.22767	3.0123	22718	427	0.84085
+fire	family	identity < 96%	observed_person	16.094	13.07	20.026	22718	427	4.0117
+fire	family	identity 96 - 98%	observed	18.822	16.445	21.663	36393	463	4.3384
+fire	family	identity 96 - 98%	within	3.9708	2.4711	5.8038	36393	463	1.9927
+fire	family	identity 96 - 98%	shared	2.699	1.7274	3.8744	36393	463	1.6429
+fire	family	identity 96 - 98%	individual	1.2718	0.14995	2.3484	36393	463	1.1277
+fire	family	identity 96 - 98%	share_shared	0.67972	0.51158	0.95109	36393	463	0.82445
+fire	family	identity 96 - 98%	share_signal_single_person	0.21097	0.14287	0.27528	36393	463	0.45931
+fire	family	identity 96 - 98%	between_people	1.7046	0.44092	2.953	24669	463	1.3056
+fire	family	identity 96 - 98%	ratio_people_to_copies	0.47968	0.13259	1.0022	24669	463	0.69259
+fire	family	identity 96 - 98%	between_people_phase_matched	5.586	-0.88181	16.747	13708	463	2.3635
+fire	family	identity 96 - 98%	ratio_people_to_copies_phase_matched	0.95813	-0.19043	2.4632	13708	463	0.97884
+fire	family	identity 96 - 98%	between_people_owner	2.5625	1.541	3.8827	36393	463	1.6008
+fire	family	identity 96 - 98%	ratio_people_to_copies_owner	0.64534	0.40285	1.0705	36393	463	0.80333
+fire	family	identity 96 - 98%	observed_person	15.487	13.528	17.783	36393	463	3.9354
+fire	family	identity 98 - 99%	observed	30.985	18.549	53.734	70898	490	5.5664
+fire	family	identity 98 - 99%	within	14.17	2.8978	34.832	70898	490	3.7643
+fire	family	identity 98 - 99%	shared	9.4029	1.5031	24.701	70898	490	3.0664
+fire	family	identity 98 - 99%	individual	4.7671	1.0023	10.279	70898	490	2.1834
+fire	family	identity 98 - 99%	share_shared	0.66358	0.32599	0.77025	70898	490	0.8146
+fire	family	identity 98 - 99%	share_signal_single_person	0.45732	0.15691	0.66525	70898	490	0.67625
+fire	family	identity 98 - 99%	between_people	3.5705	0.35386	8.0338	48201	490	1.8896
+fire	family	identity 98 - 99%	ratio_people_to_copies	0.47837	0.027909	1.9117	48201	490	0.69164
+fire	family	identity 98 - 99%	between_people_phase_matched	11.586	0.4489	30.027	24217	490	3.4038
+fire	family	identity 98 - 99%	ratio_people_to_copies_phase_matched	1.1824	0.035132	5.6772	24217	490	1.0874
+fire	family	identity 98 - 99%	between_people_owner	5.0886	2.441	9.4262	70898	490	2.2558
+fire	family	identity 98 - 99%	ratio_people_to_copies_owner	0.35911	0.10147	1.9872	70898	490	0.59926
+fire	family	identity 98 - 99%	observed_person	22.732	13.811	38.985	70898	490	4.7678
+fire	family	identity 99 - 99.5%	observed	21.332	15.72	30.311	52968	332	4.6186
+fire	family	identity 99 - 99.5%	within	4.9854	0.28649	13.031	52968	332	2.2328
+fire	family	identity 99 - 99.5%	shared	1.0378	0.31223	2.1075	52968	332	1.0187
+fire	family	identity 99 - 99.5%	individual	3.9477	-0.75432	12.212	52968	332	1.9869
+fire	family	identity 99 - 99.5%	share_shared	0.20816	0.030392	2.5596	52968	332	0.45625
+fire	family	identity 99 - 99.5%	share_signal_single_person	0.23371	0.017217	0.43161	52968	332	0.48343
+fire	family	identity 99 - 99.5%	between_people	2.5997	0.97769	4.2849	34803	332	1.6124
+fire	family	identity 99 - 99.5%	ratio_people_to_copies	2.4412	-14.293	20.545	34803	332	1.5624
+fire	family	identity 99 - 99.5%	between_people_phase_matched	1.3461	-1.0717	3.4321	14073	332	1.1602
+fire	family	identity 99 - 99.5%	ratio_people_to_copies_phase_matched	0.44916	-19.644	18.175	14073	332	0.6702
+fire	family	identity 99 - 99.5%	between_people_owner	5.6582	2.4746	10.886	52968	332	2.3787
+fire	family	identity 99 - 99.5%	ratio_people_to_copies_owner	1.1349	0.76657	8.5073	52968	332	1.0653
+fire	family	identity 99 - 99.5%	observed_person	15.454	12.745	19.36	52968	332	3.9312
+fire	family	identity >= 99.5%	observed	15.597	13.263	18.289	18936	193	3.9493
+fire	family	identity >= 99.5%	within	1.1894	-0.080416	2.6569	18936	193	1.0906
+fire	family	identity >= 99.5%	shared	0.098754	-0.098369	0.29408	18936	193	0.31425
+fire	family	identity >= 99.5%	individual	1.0907	-0.18592	2.632	18936	193	1.0443
+fire	family	identity >= 99.5%	share_shared	0.083028	-0.35032	0.72614	18936	193	0.28815
+fire	family	identity >= 99.5%	share_signal_single_person	0.076258	-0.005547	0.15311	18936	193	0.27615
+fire	family	identity >= 99.5%	between_people	2.1707	1.0126	3.5981	15315	193	1.4733
+fire	family	identity >= 99.5%	ratio_people_to_copies	2.0286	-6.6448	15.663	15315	193	1.4243
+fire	family	identity >= 99.5%	between_people_phase_matched	4.0187	1.6345	6.8034	8254	193	2.0047
+fire	family	identity >= 99.5%	ratio_people_to_copies_phase_matched	1.8167	0.95987	4.6498	8254	193	1.3479
+fire	family	identity >= 99.5%	between_people_owner	3.0332	1.3009	5.0563	18936	193	1.7416
+fire	family	identity >= 99.5%	ratio_people_to_copies_owner	2.5502	-9.3297	14.577	18936	193	1.5969
+fire	family	identity >= 99.5%	observed_person	12.635	11.098	14.429	18936	193	3.5545
+fire	family	active, identity < 96%	observed	61.143	49.498	75.561	2362	238	7.8194
+fire	family	active, identity < 96%	within	20.763	10.203	32.974	2362	238	4.5567
+fire	family	active, identity < 96%	shared	17.123	11.614	24.376	2362	238	4.138
+fire	family	active, identity < 96%	individual	3.64	-5.5794	13.243	2362	238	1.9079
+fire	family	active, identity < 96%	share_shared	0.82469	0.55011	1.4913	2362	238	0.90812
+fire	family	active, identity < 96%	share_signal_single_person	0.33959	0.19606	0.44797	2362	238	0.58274
+fire	family	active, identity < 96%	between_people	7.7029	3.1039	13.127	1314	238	2.7754
+fire	family	active, identity < 96%	ratio_people_to_copies	0.35918	0.19235	0.558	1314	238	0.59931
+fire	family	active, identity < 96%	between_people_phase_matched	10.178	3.9883	17.452	879	238	3.1904
+fire	family	active, identity < 96%	ratio_people_to_copies_phase_matched	0.3662	0.17061	0.67061	879	238	0.60515
+fire	family	active, identity < 96%	between_people_owner	11.401	5.8876	18.148	2362	238	3.3766
+fire	family	active, identity < 96%	ratio_people_to_copies_owner	0.54911	0.31948	1.1095	2362	238	0.74102
+fire	family	active, identity < 96%	observed_person	54.952	45.661	66.498	2362	238	7.4129
+fire	family	active, identity 96 - 98%	observed	59.093	52.627	66.449	4608	301	7.6872
+fire	family	active, identity 96 - 98%	within	19.107	13.494	25.44	4608	301	4.3711
+fire	family	active, identity 96 - 98%	shared	13.827	10.207	17.671	4608	301	3.7185
+fire	family	active, identity 96 - 98%	individual	5.2799	0.73571	9.5786	4608	301	2.2978
+fire	family	active, identity 96 - 98%	share_shared	0.72367	0.57442	0.95612	4608	301	0.85069
+fire	family	active, identity 96 - 98%	share_signal_single_person	0.32334	0.24905	0.38852	4608	301	0.56863
+fire	family	active, identity 96 - 98%	between_people	8.9361	5.0973	13.294	3130	301	2.9893
+fire	family	active, identity 96 - 98%	ratio_people_to_copies	0.47588	0.26369	0.78333	3130	301	0.68984
+fire	family	active, identity 96 - 98%	between_people_phase_matched	13.834	1.0269	32.152	1815	301	3.7194
+fire	family	active, identity 96 - 98%	ratio_people_to_copies_phase_matched	0.58616	0.061113	1.4125	1815	301	0.76561
+fire	family	active, identity 96 - 98%	between_people_owner	11.224	7.1875	15.857	4608	301	3.3503
+fire	family	active, identity 96 - 98%	ratio_people_to_copies_owner	0.58745	0.38263	0.86403	4608	301	0.76645
+fire	family	active, identity 96 - 98%	observed_person	47.928	42.659	53.633	4608	301	6.923
+fire	family	active, identity 98 - 99%	observed	83.106	61.362	117.01	9536	321	9.1163
+fire	family	active, identity 98 - 99%	within	36.584	16.92	69.328	9536	321	6.0485
+fire	family	active, identity 98 - 99%	shared	22.418	9.1692	46.617	9536	321	4.7348
+fire	family	active, identity 98 - 99%	individual	14.166	6.3575	22.876	9536	321	3.7638
+fire	family	active, identity 98 - 99%	share_shared	0.61278	0.42485	0.7393	9536	321	0.7828
+fire	family	active, identity 98 - 99%	share_signal_single_person	0.4402	0.2706	0.59202	9536	321	0.66348
+fire	family	active, identity 98 - 99%	between_people	17.253	9.3576	27.449	6443	321	4.1537
+fire	family	active, identity 98 - 99%	ratio_people_to_copies	0.68157	0.3044	1.32	6443	321	0.82557
+fire	family	active, identity 98 - 99%	between_people_phase_matched	23.956	4.0747	54.48	3507	321	4.8944
+fire	family	active, identity 98 - 99%	ratio_people_to_copies_phase_matched	0.94168	0.13932	2.7328	3507	321	0.9704
+fire	family	active, identity 98 - 99%	between_people_owner	22.785	14.342	33.073	9536	321	4.7733
+fire	family	active, identity 98 - 99%	ratio_people_to_copies_owner	0.62281	0.27496	1.5134	9536	321	0.78918
+fire	family	active, identity 98 - 99%	observed_person	62.81	47.451	88.449	9536	321	7.9253
+fire	family	active, identity 99 - 99.5%	observed	61.203	48.242	79.956	6439	239	7.8232
+fire	family	active, identity 99 - 99.5%	within	15.939	4.6304	33.162	6439	239	3.9924
+fire	family	active, identity 99 - 99.5%	shared	6.5559	3.2675	11.565	6439	239	2.5604
+fire	family	active, identity 99 - 99.5%	individual	9.3831	-1.9574	26.736	6439	239	3.0632
+fire	family	active, identity 99 - 99.5%	share_shared	0.41131	0.14944	1.3563	6439	239	0.64134
+fire	family	active, identity 99 - 99.5%	share_signal_single_person	0.26043	0.092801	0.41666	6439	239	0.51032
+fire	family	active, identity 99 - 99.5%	between_people	9.728	4.8936	14.885	4062	239	3.119
+fire	family	active, identity 99 - 99.5%	ratio_people_to_copies	1.5851	0.59286	8.4939	4062	239	1.259
+fire	family	active, identity 99 - 99.5%	between_people_phase_matched	5.915	0.4394	11.957	1679	239	2.4321
+fire	family	active, identity 99 - 99.5%	ratio_people_to_copies_phase_matched	0.62063	-11.532	23.036	1679	239	0.7878
+fire	family	active, identity 99 - 99.5%	between_people_owner	20.044	11.442	31.486	6439	239	4.4771
+fire	family	active, identity 99 - 99.5%	ratio_people_to_copies_owner	1.2576	0.81727	3.2482	6439	239	1.1214
+fire	family	active, identity 99 - 99.5%	observed_person	47.523	40.331	56.574	6439	239	6.8937
+fire	family	active, identity >= 99.5%	observed	49.413	41.324	58.737	2712	135	7.0294
+fire	family	active, identity >= 99.5%	within	7.1864	0.99227	14.934	2712	135	2.6807
+fire	family	active, identity >= 99.5%	shared	1.9525	0.93504	3.0252	2712	135	1.3973
+fire	family	active, identity >= 99.5%	individual	5.2339	-0.89313	13.005	2712	135	2.2878
+fire	family	active, identity >= 99.5%	share_shared	0.27169	0.087472	1.376	2712	135	0.52124
+fire	family	active, identity >= 99.5%	share_signal_single_person	0.14544	0.022323	0.25402	2712	135	0.38136
+fire	family	active, identity >= 99.5%	between_people	12.179	7.1069	17.962	2212	135	3.4899
+fire	family	active, identity >= 99.5%	ratio_people_to_copies	1.2793	0.71235	2.8716	2212	135	1.131
+fire	family	active, identity >= 99.5%	between_people_phase_matched	11.784	4.6818	20.921	1274	135	3.4328
+fire	family	active, identity >= 99.5%	ratio_people_to_copies_phase_matched	1.0151	0.51303	2.146	1274	135	1.0075
+fire	family	active, identity >= 99.5%	between_people_owner	14.915	6.738	24.369	2712	135	3.862
+fire	family	active, identity >= 99.5%	ratio_people_to_copies_owner	2.0755	1.0647	8.0888	2712	135	1.4407
+fire	family	active, identity >= 99.5%	observed_person	39.901	35.791	44.665	2712	135	6.3167
+fire	family	alleles >= 99.5% alike	observed	16.832	14.054	20.891	61224	896	4.1027
+fire	family	alleles >= 99.5% alike	within	2.9379	0.85526	6.1208	61224	896	1.714
+fire	family	alleles >= 99.5% alike	shared	1.4738	0.90174	2.1685	61224	896	1.214
+fire	family	alleles >= 99.5% alike	individual	1.4641	-0.30526	4.1807	61224	896	1.21
+fire	family	alleles >= 99.5% alike	share_shared	0.50166	0.28351	1.3115	61224	896	0.70828
+fire	family	alleles >= 99.5% alike	share_signal_single_person	0.17454	0.059547	0.30023	61224	896	0.41778
+fire	family	alleles >= 99.5% alike	between_people	0.42955	-0.41716	1.117	43319	896	0.6554
+fire	family	alleles >= 99.5% alike	ratio_people_to_copies	0.12563	-0.070604	0.72756	43319	896	0.35445
+fire	family	alleles >= 99.5% alike	between_people_phase_matched	0.58139	-0.73533	1.9969	22006	896	0.76249
+fire	family	alleles >= 99.5% alike	ratio_people_to_copies_phase_matched	0.13618	-0.10624	0.9129	22006	896	0.36902
+fire	family	alleles >= 99.5% alike	between_people_owner	2.5082	1.2553	3.9743	61224	896	1.5837
+fire	family	alleles >= 99.5% alike	ratio_people_to_copies_owner	0.85373	0.37663	3.5017	61224	896	0.92397
+fire	family	alleles >= 99.5% alike	observed_person	14.072	12.316	16.216	61224	896	3.7513
+fire	family	alleles 98 - 99.5% alike	observed	19.182	17.197	21.615	105494	1150	4.3797
+fire	family	alleles 98 - 99.5% alike	within	3.6876	2.2333	5.5292	105494	1150	1.9203
+fire	family	alleles 98 - 99.5% alike	shared	2.5464	1.7492	3.5067	105494	1150	1.5957
+fire	family	alleles 98 - 99.5% alike	individual	1.1412	0.17258	2.3149	105494	1150	1.0683
+fire	family	alleles 98 - 99.5% alike	share_shared	0.69054	0.52985	0.93283	105494	1150	0.83099
+fire	family	alleles 98 - 99.5% alike	share_signal_single_person	0.19224	0.12917	0.25964	105494	1150	0.43845
+fire	family	alleles 98 - 99.5% alike	between_people	1.8314	1.0915	2.5756	70197	1150	1.3533
+fire	family	alleles 98 - 99.5% alike	ratio_people_to_copies	0.62501	0.3867	0.9797	70197	1150	0.79057
+fire	family	alleles 98 - 99.5% alike	between_people_phase_matched	2.5995	0.019552	6.6331	35494	1150	1.6123
+fire	family	alleles 98 - 99.5% alike	ratio_people_to_copies_phase_matched	0.69044	0.0051484	1.7911	35494	1150	0.83092
+fire	family	alleles 98 - 99.5% alike	between_people_owner	2.6608	1.8528	3.536	105494	1150	1.6312
+fire	family	alleles 98 - 99.5% alike	ratio_people_to_copies_owner	0.72155	0.48842	1.1293	105494	1150	0.84944
+fire	family	alleles 98 - 99.5% alike	observed_person	15.362	13.865	17.147	105494	1150	3.9194
+fire	family	alleles < 98% alike	observed	24.28	19.945	29.263	35195	750	4.9275
+fire	family	alleles < 98% alike	within	6.9992	3.3658	11.584	35195	750	2.6456
+fire	family	alleles < 98% alike	shared	3.3194	1.8085	5.2556	35195	750	1.8219
+fire	family	alleles < 98% alike	individual	3.6799	0.74611	7.8288	35195	750	1.9183
+fire	family	alleles < 98% alike	share_shared	0.47425	0.25597	0.81276	35195	750	0.68865
+fire	family	alleles < 98% alike	share_signal_single_person	0.28827	0.17008	0.3965	35195	750	0.5369
+fire	family	alleles < 98% alike	between_people	3.9337	2.009	5.9601	22158	750	1.9834
+fire	family	alleles < 98% alike	ratio_people_to_copies	0.71731	0.40094	1.2235	22158	750	0.84694
+fire	family	alleles < 98% alike	between_people_phase_matched	7.8205	1.3242	18.128	10773	750	2.7965
+fire	family	alleles < 98% alike	ratio_people_to_copies_phase_matched	1.2989	0.27752	2.9927	10773	750	1.1397
+fire	family	alleles < 98% alike	between_people_owner	6.1445	3.5016	9.2093	35195	750	2.4788
+fire	family	alleles < 98% alike	ratio_people_to_copies_owner	0.87789	0.58813	1.4184	35195	750	0.93696
+fire	family	alleles < 98% alike	observed_person	18.77	15.945	21.656	35195	750	4.3324
+fire	family	copies identical within +-512 bp	observed	19.455	14.761	25.146	12616	327	4.4108
+fire	family	copies identical within +-512 bp	within	2.8943	-0.70148	7.3322	12616	327	1.7013
+fire	family	copies identical within +-512 bp	shared	0.073054	-0.21977	0.36718	12616	327	0.27028
+fire	family	copies identical within +-512 bp	individual	2.8212	-0.62631	7.211	12616	327	1.6797
+fire	family	copies identical within +-512 bp	share_shared	0.025241	-0.274	0.51007	12616	327	0.15887
+fire	family	copies identical within +-512 bp	share_signal_single_person	0.14877	-0.045483	0.29558	12616	327	0.38571
+fire	family	copies identical within +-512 bp	between_people	5.5429	1.1211	11.279	10339	327	2.3543
+fire	family	copies identical within +-512 bp	ratio_people_to_copies	1.2947	-2.8615	5.5885	10339	327	1.1379
+fire	family	copies identical within +-512 bp	between_people_phase_matched	5.6967	-0.73757	17.011	5040	327	2.3868
+fire	family	copies identical within +-512 bp	ratio_people_to_copies_phase_matched	1.048	-2.7359	5.9318	5040	327	1.0237
+fire	family	copies identical within +-512 bp	between_people_owner	5.4876	1.4656	10.179	12616	327	2.3426
+fire	family	copies identical within +-512 bp	ratio_people_to_copies_owner	1.896	-8.5034	10.271	12616	327	1.377
+fire	family	copies identical within +-512 bp	observed_person	13.668	11.785	15.754	12616	327	3.6971
+fire	family	copies differ within +-512 bp	observed	18.995	17.053	21.344	189297	1359	4.3583
+fire	family	copies differ within +-512 bp	within	3.7008	2.3024	5.4183	189297	1359	1.9237
+fire	family	copies differ within +-512 bp	shared	2.1696	1.6328	2.8382	189297	1359	1.4729
+fire	family	copies differ within +-512 bp	individual	1.5312	0.31944	3.0036	189297	1359	1.2374
+fire	family	copies differ within +-512 bp	share_shared	0.58624	0.41053	0.86646	189297	1359	0.76566
+fire	family	copies differ within +-512 bp	share_signal_single_person	0.19483	0.13285	0.2608	189297	1359	0.4414
+fire	family	copies differ within +-512 bp	between_people	1.7336	0.89443	2.6083	125335	1359	1.3166
+fire	family	copies differ within +-512 bp	ratio_people_to_copies	0.39056	0.1587	0.80131	125335	1359	0.62495
+fire	family	copies differ within +-512 bp	between_people_phase_matched	3.4753	0.54643	8.1518	63233	1359	1.8642
+fire	family	copies differ within +-512 bp	ratio_people_to_copies_phase_matched	0.59846	0.092244	1.6628	63233	1359	0.7736
+fire	family	copies differ within +-512 bp	between_people_owner	3.6869	2.6293	4.8346	189297	1359	1.9201
+fire	family	copies differ within +-512 bp	ratio_people_to_copies_owner	0.99625	0.68472	1.5726	189297	1359	0.99812
+fire	family	copies differ within +-512 bp	observed_person	15.598	14.208	17.189	189297	1359	3.9494
+fire	family	copies identical within +-2 kb	observed	13.82	10.568	17.728	2207	80	3.7176
+fire	family	copies identical within +-2 kb	within	0.63925	-0.78378	1.8929	2207	80	0.79953
+fire	family	copies identical within +-2 kb	shared	0.76243	0.014332	1.7908	2207	80	0.87317
+fire	family	copies identical within +-2 kb	individual	-0.12318	-2.1404	1.6394	2207	80	0
+fire	family	copies identical within +-2 kb	share_shared	1.1927	-18.205	14.011	2207	80	1.0921
+fire	family	copies identical within +-2 kb	share_signal_single_person	0.046254	-0.062803	0.13608	2207	80	0.21507
+fire	family	copies identical within +-2 kb	between_people	-0.13204	-1.4143	0.9993	1882	80	0
+fire	family	copies identical within +-2 kb	ratio_people_to_copies	-0.62764	-5.0548	7.2913	1882	80	0
+fire	family	copies identical within +-2 kb	between_people_phase_matched	0.91122	-2.3331	6.19	872	80	0.95458
+fire	family	copies identical within +-2 kb	ratio_people_to_copies_phase_matched	-1.3971	-24.48	25.418	872	80	0
+fire	family	copies identical within +-2 kb	between_people_owner	-0.73239	-3.1689	1.099	2207	80	0
+fire	family	copies identical within +-2 kb	ratio_people_to_copies_owner	-1.1457	-22.697	28.127	2207	80	0
+fire	family	copies identical within +-2 kb	observed_person	11.925	9.1488	15.268	2207	80	3.4532
+fire	family	copies identical in the bin	observed	17.714	16.193	19.412	75422	944	4.2088
+fire	family	copies identical in the bin	within	1.598	0.5921	2.6738	75422	944	1.2641
+fire	family	copies identical in the bin	shared	0.7125	0.46245	0.99509	75422	944	0.8441
+fire	family	copies identical in the bin	individual	0.88545	-0.13702	1.9064	75422	944	0.94098
+fire	family	copies identical in the bin	share_shared	0.44589	0.25411	1.2164	75422	944	0.66775
+fire	family	copies identical in the bin	share_signal_single_person	0.090208	0.035983	0.14404	75422	944	0.30035
+fire	family	copies identical in the bin	between_people	2.1381	1.1349	3.2452	56994	944	1.4622
+fire	family	copies identical in the bin	ratio_people_to_copies	1.2558	0.73055	2.3719	56994	944	1.1206
+fire	family	copies identical in the bin	between_people_phase_matched	2.0127	0.91796	3.2299	26520	944	1.4187
+fire	family	copies identical in the bin	ratio_people_to_copies_phase_matched	1.0403	0.48968	2.0464	26520	944	1.02
+fire	family	copies identical in the bin	between_people_owner	5.1686	3.0437	7.7371	75422	944	2.2734
+fire	family	copies identical in the bin	ratio_people_to_copies_owner	3.2345	1.6138	10.382	75422	944	1.7985
+fire	family	copies identical in the bin	observed_person	13.424	12.476	14.465	75422	944	3.6639
+fire	family	copies differ in the bin	observed	19.44	17.307	21.958	126491	1312	4.4091
+fire	family	copies differ in the bin	within	4.2546	2.6497	6.1702	126491	1312	2.0627
+fire	family	copies differ in the bin	shared	2.5648	1.9202	3.396	126491	1312	1.6015
+fire	family	copies differ in the bin	individual	1.6898	0.26476	3.328	126491	1312	1.2999
+fire	family	copies differ in the bin	share_shared	0.60283	0.42564	0.90988	126491	1312	0.77642
+fire	family	copies differ in the bin	share_signal_single_person	0.21886	0.15071	0.28451	126491	1312	0.46782
+fire	family	copies differ in the bin	between_people	2.5353	1.1295	4.4273	78680	1312	1.5923
+fire	family	copies differ in the bin	ratio_people_to_copies	0.49914	0.18517	1.1623	78680	1312	0.7065
+fire	family	copies differ in the bin	between_people_phase_matched	4.1803	0.59438	9.7691	41753	1312	2.0446
+fire	family	copies differ in the bin	ratio_people_to_copies_phase_matched	0.66719	0.096058	1.7653	41753	1312	0.81682
+fire	family	copies differ in the bin	between_people_owner	3.9794	2.7276	5.3897	126491	1312	1.9948
+fire	family	copies differ in the bin	ratio_people_to_copies_owner	0.93531	0.63059	1.5019	126491	1312	0.96712
+fire	family	copies differ in the bin	observed_person	16.29	14.566	18.181	126491	1312	4.036
+fire	family	reads well placed (>= 99% MAPQ >= 20)	observed	26.354	17.474	40.482	89142	840	5.1336
+fire	family	reads well placed (>= 99% MAPQ >= 20)	within	10.509	2.4241	23.703	89142	840	3.2417
+fire	family	reads well placed (>= 99% MAPQ >= 20)	shared	6.1875	1.496	15.313	89142	840	2.4875
+fire	family	reads well placed (>= 99% MAPQ >= 20)	individual	4.3214	0.67657	8.8075	89142	840	2.0788
+fire	family	reads well placed (>= 99% MAPQ >= 20)	share_shared	0.58879	0.25732	0.79853	89142	840	0.76733
+fire	family	reads well placed (>= 99% MAPQ >= 20)	share_signal_single_person	0.39876	0.14097	0.59535	89142	840	0.63147
+fire	family	reads well placed (>= 99% MAPQ >= 20)	between_people	2.8545	1.2526	4.8402	44231	840	1.6895
+fire	family	reads well placed (>= 99% MAPQ >= 20)	ratio_people_to_copies	0.76542	0.36053	1.5052	44231	840	0.87488
+fire	family	reads well placed (>= 99% MAPQ >= 20)	between_people_phase_matched	6.794	0.32768	17.324	18627	840	2.6065
+fire	family	reads well placed (>= 99% MAPQ >= 20)	ratio_people_to_copies_phase_matched	1.5039	0.10804	3.0839	18627	840	1.2263
+fire	family	reads well placed (>= 99% MAPQ >= 20)	between_people_owner	3.7043	1.9422	5.857	89142	840	1.9247
+fire	family	reads well placed (>= 99% MAPQ >= 20)	ratio_people_to_copies_owner	0.3525	0.1293	1.405	89142	840	0.59371
+fire	family	reads well placed (>= 99% MAPQ >= 20)	observed_person	19.954	14.279	29.931	89142	840	4.467
+fire	unit	paralogs	observed	16.87	15.683	18.078	201913	1367	4.1073
+fire	unit	paralogs	within	2.5635	1.8357	3.3179	201913	1367	1.6011
+fire	unit	paralogs	shared	1.9311	1.4575	2.5085	201913	1367	1.3897
+fire	unit	paralogs	individual	0.63238	0.26132	1.0061	201913	1367	0.79522
+fire	unit	paralogs	share_shared	0.75332	0.65921	0.87914	201913	1367	0.86794
+fire	unit	paralogs	share_signal_single_person	0.15195	0.11561	0.1871	201913	1367	0.38981
+fire	unit	paralogs	between_people	2.2048	1.7868	2.6658	135674	1367	1.4848
+fire	unit	paralogs	ratio_people_to_copies	0.91787	0.7362	1.1853	135674	1367	0.95805
+fire	unit	paralogs	between_people_phase_matched	1.9955	1.462	2.6512	68273	1367	1.4126
+fire	unit	paralogs	ratio_people_to_copies_phase_matched	0.82284	0.58155	1.2138	68273	1367	0.9071
+fire	unit	paralogs	between_people_owner	2.7739	2.187	3.48	201913	1367	1.6655
+fire	unit	paralogs	ratio_people_to_copies_owner	1.0821	0.83396	1.4821	201913	1367	1.0402
+fire	unit	paralogs	observed_person	13.65	12.67	14.782	201913	1367	3.6946
+fire	unit	SD	observed	16.7	15.594	17.858	175536	1319	4.0865
+fire	unit	SD	within	2.5985	1.851	3.4177	175536	1319	1.612
+fire	unit	SD	shared	1.9421	1.4219	2.5851	175536	1319	1.3936
+fire	unit	SD	individual	0.65635	0.24917	1.0575	175536	1319	0.81016
+fire	unit	SD	share_shared	0.74741	0.64645	0.88089	175536	1319	0.86453
+fire	unit	SD	share_signal_single_person	0.1556	0.1176	0.19282	175536	1319	0.39446
+fire	unit	SD	between_people	2.1668	1.7283	2.6235	118816	1319	1.472
+fire	unit	SD	ratio_people_to_copies	0.91614	0.71782	1.2243	118816	1319	0.95715
+fire	unit	SD	between_people_phase_matched	2.0558	1.4819	2.7551	60304	1319	1.4338
+fire	unit	SD	ratio_people_to_copies_phase_matched	0.8382	0.57498	1.2915	60304	1319	0.91553
+fire	unit	SD	between_people_owner	2.7508	2.1481	3.4723	175536	1319	1.6585
+fire	unit	SD	ratio_people_to_copies_owner	1.0586	0.80436	1.5195	175536	1319	1.0289
+fire	unit	SD	observed_person	13.538	12.603	14.676	175536	1319	3.6794
+fire	unit	PHR	observed	18.006	13.69	22.666	26377	64	4.2433
+fire	unit	PHR	within	2.3306	0.7272	4.6406	26377	64	1.5266
+fire	unit	PHR	shared	1.8578	0.86691	3.3464	26377	64	1.363
+fire	unit	PHR	individual	0.47282	-0.39544	1.6783	26377	64	0.68762
+fire	unit	PHR	share_shared	0.79713	0.57927	1.4279	26377	64	0.89282
+fire	unit	PHR	share_signal_single_person	0.12944	0.04501	0.22636	26377	64	0.35977
+fire	unit	PHR	between_people	2.4721	1.2086	4.1731	16858	64	1.5723
+fire	unit	PHR	ratio_people_to_copies	0.92869	0.56592	1.583	16858	64	0.96368
+fire	unit	PHR	between_people_phase_matched	1.5392	-0.0063671	3.4943	7969	64	1.2407
+fire	unit	PHR	ratio_people_to_copies_phase_matched	0.69422	-0.0044476	1.6504	7969	64	0.8332
+fire	unit	PHR	between_people_owner	2.9276	0.93893	5.5188	26377	64	1.711
+fire	unit	PHR	ratio_people_to_copies_owner	1.2561	0.53086	2.7906	26377	64	1.1208
+fire	unit	PHR	observed_person	14.396	10.722	18.284	26377	64	3.7942
+fire	unit	PHR only	observed	19.467	14.891	25.162	10492	45	4.4122
+fire	unit	PHR only	within	2.9892	0.98435	6.1112	10492	45	1.7289
+fire	unit	PHR only	shared	1.6528	0.75707	3.696	10492	45	1.2856
+fire	unit	PHR only	individual	1.3363	-0.25813	3.2578	10492	45	1.156
+fire	unit	PHR only	share_shared	0.55294	0.30851	1.1661	10492	45	0.7436
+fire	unit	PHR only	share_signal_single_person	0.15355	0.054246	0.26409	10492	45	0.39185
+fire	unit	PHR only	between_people	3.0655	1.4923	5.7572	5400	45	1.7509
+fire	unit	PHR only	ratio_people_to_copies	0.87389	0.4084	1.6638	5400	45	0.93482
+fire	unit	PHR only	between_people_phase_matched	2.0183	-0.22661	9.0573	2683	45	1.4207
+fire	unit	PHR only	ratio_people_to_copies_phase_matched	0.94249	-0.96015	7.6352	2683	45	0.97082
+fire	unit	PHR only	between_people_owner	3.9834	1.079	7.2857	10492	45	1.9958
+fire	unit	PHR only	ratio_people_to_copies_owner	1.3326	0.44367	2.3022	10492	45	1.1544
+fire	unit	PHR only	observed_person	16.033	11.89	21.343	10492	45	4.0042
+fire	unit	PHR_SD	observed	17.041	12.408	21.851	15885	40	4.128
+fire	unit	PHR_SD	within	1.8957	0.26728	4.2117	15885	40	1.3768
+fire	unit	PHR_SD	shared	1.9932	0.53013	3.8655	15885	40	1.4118
+fire	unit	PHR_SD	individual	-0.097531	-0.59351	0.78657	15885	40	0
+fire	unit	PHR_SD	share_shared	1.0514	0.67347	2.255	15885	40	1.0254
+fire	unit	PHR_SD	share_signal_single_person	0.11124	0.019058	0.21733	15885	40	0.33353
+fire	unit	PHR_SD	between_people	2.1924	0.86573	3.8419	11458	40	1.4807
+fire	unit	PHR_SD	ratio_people_to_copies	0.96871	0.58154	2.258	11458	40	0.98423
+fire	unit	PHR_SD	between_people_phase_matched	1.2961	-0.64533	3.0815	5286	40	1.1385
+fire	unit	PHR_SD	ratio_people_to_copies_phase_matched	0.57459	-0.40324	1.7621	5286	40	0.75802
+fire	unit	PHR_SD	between_people_owner	2.2302	0.68483	4.2738	15885	40	1.4934
+fire	unit	PHR_SD	ratio_people_to_copies_owner	1.1765	0.50503	4.8975	15885	40	1.0847
+fire	unit	PHR_SD	observed_person	13.314	9.6025	17.472	15885	40	3.6489
+fire	unit	paralogs, active	observed	68.67	62.35	74.905	25657	928	8.2867
+fire	unit	paralogs, active	within	20.721	15.486	26.119	25657	928	4.5521
+fire	unit	paralogs, active	shared	15.361	11.809	19.467	25657	928	3.9193
+fire	unit	paralogs, active	individual	5.3605	2.5371	8.1889	25657	928	2.3153
+fire	unit	paralogs, active	share_shared	0.74131	0.65585	0.85147	25657	928	0.86099
+fire	unit	paralogs, active	share_signal_single_person	0.30175	0.24086	0.35417	25657	928	0.54932
+fire	unit	paralogs, active	between_people	16.522	13.662	19.623	17161	928	4.0647
+fire	unit	paralogs, active	ratio_people_to_copies	0.86106	0.69093	1.1041	17161	928	0.92793
+fire	unit	paralogs, active	between_people_phase_matched	13.853	10.153	18.606	9154	928	3.7219
+fire	unit	paralogs, active	ratio_people_to_copies_phase_matched	0.75954	0.53757	1.1162	9154	928	0.87152
+fire	unit	paralogs, active	between_people_owner	21.024	16.898	26.222	25657	928	4.5851
+fire	unit	paralogs, active	ratio_people_to_copies_owner	1.0146	0.78352	1.3722	25657	928	1.0073
+fire	unit	paralogs, active	observed_person	58.563	53.317	64.722	25657	928	7.6526
+fire	unit	SD, active	observed	68.698	61.898	75.704	21766	894	8.2884
+fire	unit	SD, active	within	21.404	15.644	27.118	21766	894	4.6265
+fire	unit	SD, active	shared	15.834	11.989	20.291	21766	894	3.9792
+fire	unit	SD, active	individual	5.5698	2.4953	8.6006	21766	894	2.36
+fire	unit	SD, active	share_shared	0.73978	0.64902	0.86661	21766	894	0.8601
+fire	unit	SD, active	share_signal_single_person	0.31157	0.25198	0.36344	21766	894	0.55818
+fire	unit	SD, active	between_people	16.432	13.343	19.675	14794	894	4.0536
+fire	unit	SD, active	ratio_people_to_copies	0.86411	0.67805	1.1433	14794	894	0.92958
+fire	unit	SD, active	between_people_phase_matched	14.43	10.304	19.55	7926	894	3.7987
+fire	unit	SD, active	ratio_people_to_copies_phase_matched	0.77686	0.5308	1.1838	7926	894	0.88139
+fire	unit	SD, active	between_people_owner	21.233	16.659	26.725	21766	894	4.6079
+fire	unit	SD, active	ratio_people_to_copies_owner	0.99201	0.7599	1.4049	21766	894	0.996
+fire	unit	SD, active	observed_person	58.73	52.938	65.444	21766	894	7.6635
+fire	unit	PHR, active	observed	68.512	54.671	84.684	3891	46	8.2772
+fire	unit	PHR, active	within	16.901	6.9292	33.258	3891	46	4.111
+fire	unit	PHR, active	shared	12.711	6.3713	23.153	3891	46	3.5653
+fire	unit	PHR, active	individual	4.1893	-0.92576	12.588	3891	46	2.0468
+fire	unit	PHR, active	share_shared	0.75212	0.56402	1.1028	3891	46	0.86725
+fire	unit	PHR, active	share_signal_single_person	0.24668	0.11209	0.4005	3891	46	0.49667
+fire	unit	PHR, active	between_people	17.084	10.425	26.122	2367	46	4.1333
+fire	unit	PHR, active	ratio_people_to_copies	0.84313	0.51721	1.3881	2367	46	0.91822
+fire	unit	PHR, active	between_people_phase_matched	10.125	0.46994	20.816	1228	46	3.1819
+fire	unit	PHR, active	ratio_people_to_copies_phase_matched	0.63032	0.033801	1.4579	1228	46	0.79393
+fire	unit	PHR, active	between_people_owner	19.851	8.7326	33.385	3891	46	4.4555
+fire	unit	PHR, active	ratio_people_to_copies_owner	1.1746	0.50282	2.3192	3891	46	1.0838
+fire	unit	PHR, active	observed_person	57.627	44.879	72.396	3891	46	7.5912
+fire	unit	identity < 96%	observed	16.199	14.074	18.387	22718	427	4.0248
+fire	unit	identity < 96%	within	3.5579	1.9966	5.3844	22718	427	1.8862
+fire	unit	identity < 96%	shared	3.4675	1.7445	5.7185	22718	427	1.8621
+fire	unit	identity < 96%	individual	0.090345	-1.018	1.0428	22718	427	0.30057
+fire	unit	identity < 96%	share_shared	0.97461	0.68319	1.2984	22718	427	0.98722
+fire	unit	identity < 96%	share_signal_single_person	0.21963	0.14049	0.29852	22718	427	0.46865
+fire	unit	identity < 96%	between_people	1.3152	0.57688	2.1511	12686	427	1.1468
+fire	unit	identity < 96%	ratio_people_to_copies	0.32414	0.19651	0.50259	12686	427	0.56933
+fire	unit	identity < 96%	between_people_phase_matched	1.5927	0.51655	2.8334	8021	427	1.262
+fire	unit	identity < 96%	ratio_people_to_copies_phase_matched	0.28866	0.12773	0.57005	8021	427	0.53727
+fire	unit	identity < 96%	between_people_owner	1.25	0.6701	1.9003	22718	427	1.118
+fire	unit	identity < 96%	ratio_people_to_copies_owner	0.35132	0.22137	0.53071	22718	427	0.59272
+fire	unit	identity < 96%	observed_person	13.922	11.439	16.874	22718	427	3.7313
+fire	unit	identity 96 - 98%	observed	15.816	14.605	17.181	36393	463	3.977
+fire	unit	identity 96 - 98%	within	2.2775	1.5815	3.0829	36393	463	1.5091
+fire	unit	identity 96 - 98%	shared	2.0615	1.45	2.8064	36393	463	1.4358
+fire	unit	identity 96 - 98%	individual	0.21601	-0.28062	0.72316	36393	463	0.46477
+fire	unit	identity 96 - 98%	share_shared	0.90515	0.72834	1.1448	36393	463	0.9514
+fire	unit	identity 96 - 98%	share_signal_single_person	0.144	0.1049	0.18392	36393	463	0.37947
+fire	unit	identity 96 - 98%	between_people	1.7495	1.1289	2.4584	24669	463	1.3227
+fire	unit	identity 96 - 98%	ratio_people_to_copies	0.66785	0.4122	1.0213	24669	463	0.81722
+fire	unit	identity 96 - 98%	between_people_phase_matched	1.6352	0.82493	2.5781	13708	463	1.2788
+fire	unit	identity 96 - 98%	ratio_people_to_copies_phase_matched	0.58153	0.29816	0.94108	13708	463	0.76258
+fire	unit	identity 96 - 98%	between_people_owner	1.6535	1.0932	2.2796	36393	463	1.2859
+fire	unit	identity 96 - 98%	ratio_people_to_copies_owner	0.72602	0.47642	1.0561	36393	463	0.85207
+fire	unit	identity 96 - 98%	observed_person	12.911	11.733	14.31	36393	463	3.5931
+fire	unit	identity 98 - 99%	observed	18.952	16.948	21.145	70898	490	4.3534
+fire	unit	identity 98 - 99%	within	3.8053	2.3319	5.549	70898	490	1.9507
+fire	unit	identity 98 - 99%	shared	2.5754	1.6014	3.9269	70898	490	1.6048
+fire	unit	identity 98 - 99%	individual	1.2298	0.49716	2.055	70898	490	1.109
+fire	unit	identity 98 - 99%	share_shared	0.6768	0.55656	0.82399	70898	490	0.82268
+fire	unit	identity 98 - 99%	share_signal_single_person	0.20079	0.13233	0.2709	70898	490	0.44809
+fire	unit	identity 98 - 99%	between_people	2.5573	1.8436	3.3653	48201	490	1.5992
+fire	unit	identity 98 - 99%	ratio_people_to_copies	0.80926	0.5736	1.2055	48201	490	0.89959
+fire	unit	identity 98 - 99%	between_people_phase_matched	2.3919	1.3379	3.7378	24217	490	1.5466
+fire	unit	identity 98 - 99%	ratio_people_to_copies_phase_matched	0.85831	0.48561	1.7066	24217	490	0.92645
+fire	unit	identity 98 - 99%	between_people_owner	3.5802	2.438	4.9892	70898	490	1.8921
+fire	unit	identity 98 - 99%	ratio_people_to_copies_owner	0.94086	0.60795	1.5784	70898	490	0.96998
+fire	unit	identity 98 - 99%	observed_person	14.841	13.226	16.756	70898	490	3.8524
+fire	unit	identity 99 - 99.5%	observed	15.187	13.723	16.857	52968	332	3.8971
+fire	unit	identity 99 - 99.5%	within	1.195	0.48043	1.9659	52968	332	1.0932
+fire	unit	identity 99 - 99.5%	shared	0.83252	0.50109	1.2703	52968	332	0.91243
+fire	unit	identity 99 - 99.5%	individual	0.36252	-0.23639	0.97743	52968	332	0.6021
+fire	unit	identity 99 - 99.5%	share_shared	0.69665	0.44528	1.4521	52968	332	0.83465
+fire	unit	identity 99 - 99.5%	share_signal_single_person	0.078688	0.034593	0.11954	52968	332	0.28051
+fire	unit	identity 99 - 99.5%	between_people	2.2697	1.4656	3.2044	34803	332	1.5066
+fire	unit	identity 99 - 99.5%	ratio_people_to_copies	2.1166	1.2496	5.5167	34803	332	1.4549
+fire	unit	identity 99 - 99.5%	between_people_phase_matched	1.6204	0.45391	3.0589	14073	332	1.2729
+fire	unit	identity 99 - 99.5%	ratio_people_to_copies_phase_matched	3.1269	-12.099	15.698	14073	332	1.7683
+fire	unit	identity 99 - 99.5%	between_people_owner	2.6446	1.8291	3.6807	52968	332	1.6262
+fire	unit	identity 99 - 99.5%	ratio_people_to_copies_owner	2.2129	1.5429	4.4252	52968	332	1.4876
+fire	unit	identity 99 - 99.5%	observed_person	12.246	10.996	14.049	52968	332	3.4995
+fire	unit	identity >= 99.5%	observed	16.616	14.215	19.237	18936	193	4.0763
+fire	unit	identity >= 99.5%	within	1.0988	0.11224	2.3466	18936	193	1.0482
+fire	unit	identity >= 99.5%	shared	0.49804	0.14822	0.92334	18936	193	0.70572
+fire	unit	identity >= 99.5%	individual	0.60074	-0.19708	1.5337	18936	193	0.77507
+fire	unit	identity >= 99.5%	share_shared	0.45327	0.21268	1.5792	18936	193	0.67325
+fire	unit	identity >= 99.5%	share_signal_single_person	0.066128	0.0067246	0.12648	18936	193	0.25715
+fire	unit	identity >= 99.5%	between_people	2.4177	1.2694	3.8806	15315	193	1.5549
+fire	unit	identity >= 99.5%	ratio_people_to_copies	1.8367	0.80928	10.492	15315	193	1.3552
+fire	unit	identity >= 99.5%	between_people_phase_matched	2.4618	0.88746	4.4749	8254	193	1.569
+fire	unit	identity >= 99.5%	ratio_people_to_copies_phase_matched	2.5431	-8.6536	26.9	8254	193	1.5947
+fire	unit	identity >= 99.5%	between_people_owner	4.0979	2.0196	7.3167	18936	193	2.0243
+fire	unit	identity >= 99.5%	ratio_people_to_copies_owner	3.7295	1.4351	25.326	18936	193	1.9312
+fire	unit	identity >= 99.5%	observed_person	14.209	12.439	16.192	18936	193	3.7695
+fire	unit	active, identity < 96%	observed	76.79	61.933	96.22	2362	238	8.763
+fire	unit	active, identity < 96%	within	34.453	20.956	52.22	2362	238	5.8696
+fire	unit	active, identity < 96%	shared	33.199	17.495	54.888	2362	238	5.7618
+fire	unit	active, identity < 96%	individual	1.2538	-8.8665	10.464	2362	238	1.1198
+fire	unit	active, identity < 96%	share_shared	0.96361	0.68458	1.2579	2362	238	0.98163
+fire	unit	active, identity < 96%	share_signal_single_person	0.44866	0.33536	0.54601	2362	238	0.66982
+fire	unit	active, identity < 96%	between_people	11.304	4.9665	19.486	1314	238	3.3621
+fire	unit	active, identity < 96%	ratio_people_to_copies	0.29449	0.18771	0.43871	1314	238	0.54267
+fire	unit	active, identity < 96%	between_people_phase_matched	11.366	3.5383	21.71	879	238	3.3714
+fire	unit	active, identity < 96%	ratio_people_to_copies_phase_matched	0.2351	0.10495	0.4495	879	238	0.48487
+fire	unit	active, identity < 96%	between_people_owner	11.601	6.2441	17.968	2362	238	3.406
+fire	unit	active, identity < 96%	ratio_people_to_copies_owner	0.33671	0.21935	0.49242	2362	238	0.58027
+fire	unit	active, identity < 96%	observed_person	73.244	54.203	100.27	2362	238	8.5583
+fire	unit	active, identity 96 - 98%	observed	60.072	53.369	67.389	4608	301	7.7506
+fire	unit	active, identity 96 - 98%	within	18.65	13.637	24.683	4608	301	4.3186
+fire	unit	active, identity 96 - 98%	shared	16.344	11.827	21.739	4608	301	4.0428
+fire	unit	active, identity 96 - 98%	individual	2.3059	-1.479	6.0342	4608	301	1.5185
+fire	unit	active, identity 96 - 98%	share_shared	0.87636	0.71244	1.0921	4608	301	0.93614
+fire	unit	active, identity 96 - 98%	share_signal_single_person	0.31046	0.25008	0.37005	4608	301	0.55719
+fire	unit	active, identity 96 - 98%	between_people	12.718	8.5903	18.012	3130	301	3.5662
+fire	unit	active, identity 96 - 98%	ratio_people_to_copies	0.62098	0.39016	0.9498	3130	301	0.78802
+fire	unit	active, identity 96 - 98%	between_people_phase_matched	12.615	7.2761	19.961	1815	301	3.5517
+fire	unit	active, identity 96 - 98%	ratio_people_to_copies_phase_matched	0.60009	0.32713	0.97583	1815	301	0.77465
+fire	unit	active, identity 96 - 98%	between_people_owner	12.524	8.8343	16.979	4608	301	3.5389
+fire	unit	active, identity 96 - 98%	ratio_people_to_copies_owner	0.67151	0.44418	0.94997	4608	301	0.81946
+fire	unit	active, identity 96 - 98%	observed_person	53.068	46.59	60.784	4608	301	7.2848
+fire	unit	active, identity 98 - 99%	observed	79.814	68.885	92.385	9536	321	8.9339
+fire	unit	active, identity 98 - 99%	within	28.669	17.745	41.562	9536	321	5.3543
+fire	unit	active, identity 98 - 99%	shared	19.315	12.284	28.613	9536	321	4.3949
+fire	unit	active, identity 98 - 99%	individual	9.354	4.3105	15.46	9536	321	3.0584
+fire	unit	active, identity 98 - 99%	share_shared	0.67372	0.55815	0.81125	9536	321	0.82081
+fire	unit	active, identity 98 - 99%	share_signal_single_person	0.3592	0.25263	0.45131	9536	321	0.59933
+fire	unit	active, identity 98 - 99%	between_people	18.12	13.376	23.848	6443	321	4.2567
+fire	unit	active, identity 98 - 99%	ratio_people_to_copies	0.76717	0.55008	1.1276	6443	321	0.87588
+fire	unit	active, identity 98 - 99%	between_people_phase_matched	14.84	8.3529	23.168	3507	321	3.8523
+fire	unit	active, identity 98 - 99%	ratio_people_to_copies_phase_matched	0.76954	0.42923	1.4912	3507	321	0.87723
+fire	unit	active, identity 98 - 99%	between_people_owner	25.26	17.643	35.395	9536	321	5.026
+fire	unit	active, identity 98 - 99%	ratio_people_to_copies_owner	0.88111	0.55649	1.4862	9536	321	0.93867
+fire	unit	active, identity 98 - 99%	observed_person	64.563	55.751	75.567	9536	321	8.0351
+fire	unit	active, identity 99 - 99.5%	observed	59.443	52.569	66.633	6439	239	7.7099
+fire	unit	active, identity 99 - 99.5%	within	10.735	5.337	16.593	6439	239	3.2764
+fire	unit	active, identity 99 - 99.5%	shared	7.0805	4.5496	10.104	6439	239	2.6609
+fire	unit	active, identity 99 - 99.5%	individual	3.6545	-0.80748	8.1867	6439	239	1.9117
+fire	unit	active, identity 99 - 99.5%	share_shared	0.65957	0.43695	1.1317	6439	239	0.81214
+fire	unit	active, identity 99 - 99.5%	share_signal_single_person	0.18059	0.099145	0.25001	6439	239	0.42496
+fire	unit	active, identity 99 - 99.5%	between_people	19.189	13.568	25.045	4062	239	4.3805
+fire	unit	active, identity 99 - 99.5%	ratio_people_to_copies	1.8489	1.1275	3.8501	4062	239	1.3597
+fire	unit	active, identity 99 - 99.5%	between_people_phase_matched	14.172	4.9105	23.996	1679	239	3.7646
+fire	unit	active, identity 99 - 99.5%	ratio_people_to_copies_phase_matched	2.2651	0.82303	6.0114	1679	239	1.505
+fire	unit	active, identity 99 - 99.5%	between_people_owner	21.699	16.121	28.152	6439	239	4.6582
+fire	unit	active, identity 99 - 99.5%	ratio_people_to_copies_owner	2.0213	1.485	3.4171	6439	239	1.4217
+fire	unit	active, identity 99 - 99.5%	observed_person	51.679	45.076	59.861	6439	239	7.1888
+fire	unit	active, identity >= 99.5%	observed	58.927	46.921	72.839	2712	135	7.6764
+fire	unit	active, identity >= 99.5%	within	8.045	1.2365	16.534	2712	135	2.8364
+fire	unit	active, identity >= 99.5%	shared	3.9097	1.5279	6.6993	2712	135	1.9773
+fire	unit	active, identity >= 99.5%	individual	4.1352	-1.1864	10.539	2712	135	2.0335
+fire	unit	active, identity >= 99.5%	share_shared	0.48598	0.29049	1.5507	2712	135	0.69713
+fire	unit	active, identity >= 99.5%	share_signal_single_person	0.13652	0.023876	0.23671	2712	135	0.36949
+fire	unit	active, identity >= 99.5%	between_people	15.451	8.1657	24.79	2212	135	3.9307
+fire	unit	active, identity >= 99.5%	ratio_people_to_copies	1.6749	0.77523	9.1589	2212	135	1.2942
+fire	unit	active, identity >= 99.5%	between_people_phase_matched	14.193	4.924	26.293	1274	135	3.7673
+fire	unit	active, identity >= 99.5%	ratio_people_to_copies_phase_matched	2.2141	0.70725	15.354	1274	135	1.488
+fire	unit	active, identity >= 99.5%	between_people_owner	27.172	13.084	48.573	2712	135	5.2127
+fire	unit	active, identity >= 99.5%	ratio_people_to_copies_owner	3.3775	1.3597	22.371	2712	135	1.8378
+fire	unit	active, identity >= 99.5%	observed_person	50.356	42.806	57.486	2712	135	7.0962
+fire	unit	alleles >= 99.5% alike	observed	14.302	13.284	15.335	61224	896	3.7818
+fire	unit	alleles >= 99.5% alike	within	1.229	0.692	1.8327	61224	896	1.1086
+fire	unit	alleles >= 99.5% alike	shared	0.98053	0.70075	1.3046	61224	896	0.99022
+fire	unit	alleles >= 99.5% alike	individual	0.24847	-0.1996	0.70954	61224	896	0.49847
+fire	unit	alleles >= 99.5% alike	share_shared	0.79783	0.5633	1.2466	61224	896	0.89321
+fire	unit	alleles >= 99.5% alike	share_signal_single_person	0.08593	0.05087	0.12184	61224	896	0.29314
+fire	unit	alleles >= 99.5% alike	between_people	1.4846	0.89065	2.1496	43319	896	1.2185
+fire	unit	alleles >= 99.5% alike	ratio_people_to_copies	1.064	0.69004	1.6677	43319	896	1.0315
+fire	unit	alleles >= 99.5% alike	between_people_phase_matched	1.633	0.87788	2.5076	22006	896	1.2779
+fire	unit	alleles >= 99.5% alike	ratio_people_to_copies_phase_matched	0.86618	0.49561	1.4134	22006	896	0.93069
+fire	unit	alleles >= 99.5% alike	between_people_owner	2.4001	1.2953	3.8451	61224	896	1.5492
+fire	unit	alleles >= 99.5% alike	ratio_people_to_copies_owner	1.9529	1.0616	3.9465	61224	896	1.3975
+fire	unit	alleles >= 99.5% alike	observed_person	11.545	10.802	12.339	61224	896	3.3978
+fire	unit	alleles 98 - 99.5% alike	observed	17.187	15.753	18.711	105494	1150	4.1458
+fire	unit	alleles 98 - 99.5% alike	within	2.6132	1.7747	3.5725	105494	1150	1.6165
+fire	unit	alleles 98 - 99.5% alike	shared	2.2034	1.5602	2.988	105494	1150	1.4844
+fire	unit	alleles 98 - 99.5% alike	individual	0.4098	0.0015472	0.89733	105494	1150	0.64016
+fire	unit	alleles 98 - 99.5% alike	share_shared	0.84318	0.70832	0.99923	105494	1150	0.91825
+fire	unit	alleles 98 - 99.5% alike	share_signal_single_person	0.15204	0.10855	0.19514	105494	1150	0.38993
+fire	unit	alleles 98 - 99.5% alike	between_people	2.0547	1.5615	2.6478	70197	1150	1.4334
+fire	unit	alleles 98 - 99.5% alike	ratio_people_to_copies	0.83388	0.61861	1.1415	70197	1150	0.91317
+fire	unit	alleles 98 - 99.5% alike	between_people_phase_matched	1.6638	0.98568	2.4775	35494	1150	1.2899
+fire	unit	alleles 98 - 99.5% alike	ratio_people_to_copies_phase_matched	0.66325	0.388	1.1542	35494	1150	0.8144
+fire	unit	alleles 98 - 99.5% alike	between_people_owner	2.0859	1.6025	2.6636	105494	1150	1.4443
+fire	unit	alleles 98 - 99.5% alike	ratio_people_to_copies_owner	0.79821	0.61527	1.0996	105494	1150	0.89342
+fire	unit	alleles 98 - 99.5% alike	observed_person	14.008	12.707	15.493	105494	1150	3.7428
+fire	unit	alleles < 98% alike	observed	20.387	18.02	23.463	35195	750	4.5152
+fire	unit	alleles < 98% alike	within	4.736	2.7677	7.0875	35195	750	2.1762
+fire	unit	alleles < 98% alike	shared	2.7686	1.6788	4.2364	35195	750	1.6639
+fire	unit	alleles < 98% alike	individual	1.9673	0.84191	3.1218	35195	750	1.4026
+fire	unit	alleles < 98% alike	share_shared	0.5846	0.4824	0.73359	35195	750	0.76459
+fire	unit	alleles < 98% alike	share_signal_single_person	0.2323	0.15326	0.30736	35195	750	0.48197
+fire	unit	alleles < 98% alike	between_people	4.088	2.8284	5.526	22158	750	2.0219
+fire	unit	alleles < 98% alike	ratio_people_to_copies	0.97943	0.68384	1.6742	22158	750	0.98966
+fire	unit	alleles < 98% alike	between_people_phase_matched	3.8288	2.0117	6.1531	10773	750	1.9567
+fire	unit	alleles < 98% alike	ratio_people_to_copies_phase_matched	1.177	0.61276	2.2624	10773	750	1.0849
+fire	unit	alleles < 98% alike	between_people_owner	5.4862	3.9387	7.2181	35195	750	2.3423
+fire	unit	alleles < 98% alike	ratio_people_to_copies_owner	1.1584	0.80208	1.8644	35195	750	1.0763
+fire	unit	alleles < 98% alike	observed_person	16.237	14.376	18.7	35195	750	4.0295
+fire	unit	copies identical within +-512 bp	observed	15.436	13.861	17.462	12616	327	3.9289
+fire	unit	copies identical within +-512 bp	within	0.33134	-0.60297	1.4999	12616	327	0.57562
+fire	unit	copies identical within +-512 bp	shared	0.24773	0.079418	0.4804	12616	327	0.49772
+fire	unit	copies identical within +-512 bp	individual	0.083612	-0.82768	1.2039	12616	327	0.28916
+fire	unit	copies identical within +-512 bp	share_shared	0.74765	-6.5631	6.9503	12616	327	0.86467
+fire	unit	copies identical within +-512 bp	share_signal_single_person	0.021465	-0.039435	0.091057	12616	327	0.14651
+fire	unit	copies identical within +-512 bp	between_people	2.4474	0.98037	4.4053	10339	327	1.5644
+fire	unit	copies identical within +-512 bp	ratio_people_to_copies	2.881	-11.337	28.622	10339	327	1.6974
+fire	unit	copies identical within +-512 bp	between_people_phase_matched	1.6907	-0.32471	4.5545	5040	327	1.3003
+fire	unit	copies identical within +-512 bp	ratio_people_to_copies_phase_matched	3.4945	-25.55	22.242	5040	327	1.8694
+fire	unit	copies identical within +-512 bp	between_people_owner	2.7705	1.2581	4.7681	12616	327	1.6645
+fire	unit	copies identical within +-512 bp	ratio_people_to_copies_owner	8.3615	-64.074	75.27	12616	327	2.8916
+fire	unit	copies identical within +-512 bp	observed_person	12.689	11.571	14.036	12616	327	3.5621
+fire	unit	copies differ within +-512 bp	observed	16.966	15.741	18.21	189297	1359	4.119
+fire	unit	copies differ within +-512 bp	within	2.7123	1.9622	3.5239	189297	1359	1.6469
+fire	unit	copies differ within +-512 bp	shared	2.0433	1.5452	2.6558	189297	1359	1.4294
+fire	unit	copies differ within +-512 bp	individual	0.66895	0.2821	1.0682	189297	1359	0.81789
+fire	unit	copies differ within +-512 bp	share_shared	0.75336	0.6621	0.87765	189297	1359	0.86796
+fire	unit	copies differ within +-512 bp	share_signal_single_person	0.15987	0.12116	0.19734	189297	1359	0.39983
+fire	unit	copies differ within +-512 bp	between_people	2.1847	1.7751	2.6404	125335	1359	1.4781
+fire	unit	copies differ within +-512 bp	ratio_people_to_copies	0.8635	0.68178	1.116	125335	1359	0.92924
+fire	unit	copies differ within +-512 bp	between_people_phase_matched	2.0198	1.4734	2.7187	63233	1359	1.4212
+fire	unit	copies differ within +-512 bp	ratio_people_to_copies_phase_matched	0.7829	0.54705	1.1644	63233	1359	0.88482
+fire	unit	copies differ within +-512 bp	between_people_owner	2.7741	2.1945	3.493	189297	1359	1.6656
+fire	unit	copies differ within +-512 bp	ratio_people_to_copies_owner	1.0228	0.78983	1.4075	189297	1359	1.0113
+fire	unit	copies differ within +-512 bp	observed_person	13.714	12.704	14.898	189297	1359	3.7032
+fire	unit	copies identical within +-2 kb	observed	14.374	11.407	17.843	2207	80	3.7913
+fire	unit	copies identical within +-2 kb	within	0.60621	-0.39047	1.6519	2207	80	0.7786
+fire	unit	copies identical within +-2 kb	shared	0.25063	0.023962	0.57618	2207	80	0.50063
+fire	unit	copies identical within +-2 kb	individual	0.35558	-0.67854	1.4949	2207	80	0.5963
+fire	unit	copies identical within +-2 kb	share_shared	0.41344	-5.016	4.8245	2207	80	0.643
+fire	unit	copies identical within +-2 kb	share_signal_single_person	0.042174	-0.030242	0.10596	2207	80	0.20536
+fire	unit	copies identical within +-2 kb	between_people	0.55342	-0.44772	1.7899	1882	80	0.74392
+fire	unit	copies identical within +-2 kb	ratio_people_to_copies	1.2325	-6.6227	7.9887	1882	80	1.1102
+fire	unit	copies identical within +-2 kb	between_people_phase_matched	-0.62654	-2.4685	1.1881	872	80	0
+fire	unit	copies identical within +-2 kb	ratio_people_to_copies_phase_matched	-2.4569	-13.331	20.61	872	80	0
+fire	unit	copies identical within +-2 kb	between_people_owner	0.20171	-0.83458	1.207	2207	80	0.44912
+fire	unit	copies identical within +-2 kb	ratio_people_to_copies_owner	0.33274	-6.1499	5.0021	2207	80	0.57684
+fire	unit	copies identical within +-2 kb	observed_person	12.504	10.035	15.123	2207	80	3.5361
+fire	unit	copies identical in the bin	observed	15.637	14.694	16.75	75422	944	3.9544
+fire	unit	copies identical in the bin	within	0.88387	0.41633	1.4141	75422	944	0.94014
+fire	unit	copies identical in the bin	shared	0.61841	0.44029	0.81171	75422	944	0.78639
+fire	unit	copies identical in the bin	individual	0.26546	-0.11119	0.69774	75422	944	0.51523
+fire	unit	copies identical in the bin	share_shared	0.69966	0.49855	1.2479	75422	944	0.83646
+fire	unit	copies identical in the bin	share_signal_single_person	0.056524	0.028026	0.085774	75422	944	0.23775
+fire	unit	copies identical in the bin	between_people	2.332	1.7975	2.9427	56994	944	1.5271
+fire	unit	copies identical in the bin	ratio_people_to_copies	2.0259	1.4036	3.4664	56994	944	1.4233
+fire	unit	copies identical in the bin	between_people_phase_matched	2.2533	1.5392	3.0766	26520	944	1.5011
+fire	unit	copies identical in the bin	ratio_people_to_copies_phase_matched	2.3766	1.5562	4.5951	26520	944	1.5416
+fire	unit	copies identical in the bin	between_people_owner	2.8675	2.1758	3.7854	75422	944	1.6934
+fire	unit	copies identical in the bin	ratio_people_to_copies_owner	3.2443	2.2162	6.5259	75422	944	1.8012
+fire	unit	copies identical in the bin	observed_person	12.57	11.763	13.534	75422	944	3.5454
+fire	unit	copies differ in the bin	observed	17.606	16.14	19.083	126491	1312	4.1959
+fire	unit	copies differ in the bin	within	3.565	2.5867	4.6639	126491	1312	1.8881
+fire	unit	copies differ in the bin	shared	2.7139	2.0216	3.5739	126491	1312	1.6474
+fire	unit	copies differ in the bin	individual	0.85116	0.35972	1.3393	126491	1312	0.92258
+fire	unit	copies differ in the bin	share_shared	0.76125	0.66607	0.88623	126491	1312	0.87249
+fire	unit	copies differ in the bin	share_signal_single_person	0.20249	0.15522	0.25128	126491	1312	0.44999
+fire	unit	copies differ in the bin	between_people	2.1126	1.6645	2.614	78680	1312	1.4535
+fire	unit	copies differ in the bin	ratio_people_to_copies	0.6386	0.49772	0.81905	78680	1312	0.79912
+fire	unit	copies differ in the bin	between_people_phase_matched	1.8318	1.2456	2.5842	41753	1312	1.3534
+fire	unit	copies differ in the bin	ratio_people_to_copies_phase_matched	0.54463	0.36976	0.81145	41753	1312	0.73799
+fire	unit	copies differ in the bin	between_people_owner	2.718	2.0051	3.579	126491	1312	1.6486
+fire	unit	copies differ in the bin	ratio_people_to_copies_owner	0.76242	0.56868	1.0821	126491	1312	0.87316
+fire	unit	copies differ in the bin	observed_person	14.294	13.008	15.684	126491	1312	3.7807
+fire	unit	reads well placed (>= 99% MAPQ >= 20)	observed	17.751	15.926	19.824	89142	840	4.2132
+fire	unit	reads well placed (>= 99% MAPQ >= 20)	within	2.8925	1.7216	4.3982	89142	840	1.7007
+fire	unit	reads well placed (>= 99% MAPQ >= 20)	shared	2.2617	1.4703	3.3117	89142	840	1.5039
+fire	unit	reads well placed (>= 99% MAPQ >= 20)	individual	0.63082	0.043486	1.2568	89142	840	0.79424
+fire	unit	reads well placed (>= 99% MAPQ >= 20)	share_shared	0.78191	0.6529	0.979	89142	840	0.88426
+fire	unit	reads well placed (>= 99% MAPQ >= 20)	share_signal_single_person	0.16295	0.10547	0.22163	89142	840	0.40367
+fire	unit	reads well placed (>= 99% MAPQ >= 20)	between_people	2.8207	1.9767	3.7679	44231	840	1.6795
+fire	unit	reads well placed (>= 99% MAPQ >= 20)	ratio_people_to_copies	1.0046	0.7528	1.4208	44231	840	1.0023
+fire	unit	reads well placed (>= 99% MAPQ >= 20)	between_people_phase_matched	2.5219	1.3601	3.8961	18627	840	1.588
+fire	unit	reads well placed (>= 99% MAPQ >= 20)	ratio_people_to_copies_phase_matched	0.94961	0.51605	1.5103	18627	840	0.97448
+fire	unit	reads well placed (>= 99% MAPQ >= 20)	between_people_owner	2.9221	2.0583	4.0152	89142	840	1.7094
+fire	unit	reads well placed (>= 99% MAPQ >= 20)	ratio_people_to_copies_owner	1.0102	0.6863	1.7247	89142	840	1.0051
+fire	unit	reads well placed (>= 99% MAPQ >= 20)	observed_person	14.366	12.759	16.12	89142	840	3.7902
+fire	family	allelic	within	1.6756	0.44813	3.5536	458056	1645	1.2945
+fire	family	allelic	observed	18.098	16.365	20.333	458056	1645	4.2541
+fire	family	allelic	share_signal_single_person	0.092588	0.026442	0.17605	458056	1645	0.30428
+fire	family	allelic, duplicated DNA	within	1.9951	0.52839	4.1996	428117	1585	1.4125
+fire	family	allelic, duplicated DNA	observed	18.466	16.577	21.082	428117	1585	4.2973
+fire	family	allelic, duplicated DNA	share_signal_single_person	0.10804	0.032028	0.20436	428117	1585	0.32869
+fire	family	allelic, unique DNA	within	-0.020652	-0.78147	0.70388	29939	60	0
+fire	family	allelic, unique DNA	observed	16.14	12.864	20.052	29939	60	4.0174
+fire	family	allelic, unique DNA	share_signal_single_person	-0.0012796	-0.048175	0.042326	29939	60	0
+fire	family	normal pairs	within	15.962	14.324	17.745	1092317	6754	3.9953
+fire	family	normal pairs	observed	30.372	28.582	32.349	1092317	6754	5.5111
+fire	family	normal pairs	shared	18.388	16.614	20.222	834348	6754	4.2882
+fire	family	normal pairs	between_people	1.311	0.99548	1.6903	1021178	6754	1.145
+fire	family	normal pairs	between_people_owner	1.311	0.99548	1.6903	1021178	6754	1.145
+fire	family	normal pairs	share_shared	1.0096	0.95919	1.0654	834348	6754	1.0048
+fire	family	normal pairs	share_signal_single_person	0.52555	0.50012	0.54926	1092317	6754	0.72495
+fire	family	normal pairs	ratio_people_to_copies	0.077796	0.059888	0.10041	1021178	6754	0.27892
+fire	family	normal pairs	ratio_people_to_copies_owner	0.077796	0.059888	0.10041	1021178	6754	0.27892
+fire	family	normal pairs, pooled tier	within	18.009	15.348	21.088	335622	3175	4.2437
+fire	family	normal pairs, pooled tier	observed	32.606	29.672	35.811	335622	3175	5.7102
+fire	family	normal pairs, pooled tier	shared	18.431	15.848	21.517	335622	3175	4.2932
+fire	family	normal pairs, pooled tier	between_people	1.0825	0.71276	1.4399	335622	3175	1.0404
+fire	family	normal pairs, pooled tier	between_people_owner	1.0825	0.71276	1.4399	335622	3175	1.0404
+fire	family	normal pairs, pooled tier	share_shared	1.0235	0.94867	1.1144	335622	3175	1.0117
+fire	family	normal pairs, pooled tier	share_signal_single_person	0.55231	0.51437	0.59084	335622	3175	0.74317
+fire	family	normal pairs, pooled tier	ratio_people_to_copies	0.060108	0.040788	0.078378	335622	3175	0.24517
+fire	family	normal pairs, pooled tier	ratio_people_to_copies_owner	0.060108	0.040788	0.078378	335622	3175	0.24517
+fire	family	normal pairs, pooled tier, active	within	111.79	96.079	130.55	44508	2703	10.573
+fire	family	normal pairs, pooled tier, active	observed	151.75	134.92	170.02	44508	2703	12.319
+fire	family	normal pairs, pooled tier, active	shared	112.73	97.653	130.03	44508	2703	10.617
+fire	family	normal pairs, pooled tier, active	between_people	6.179	3.9953	8.3368	44508	2703	2.4858
+fire	family	normal pairs, pooled tier, active	between_people_owner	6.179	3.9953	8.3368	44508	2703	2.4858
+fire	family	normal pairs, pooled tier, active	share_shared	1.0084	0.93312	1.0989	44508	2703	1.0042
+fire	family	normal pairs, pooled tier, active	share_signal_single_person	0.73668	0.70475	0.76787	44508	2703	0.8583
+fire	family	normal pairs, pooled tier, active	ratio_people_to_copies	0.055273	0.035951	0.073119	44508	2703	0.2351
+fire	family	normal pairs, pooled tier, active	ratio_people_to_copies_owner	0.055273	0.035951	0.073119	44508	2703	0.2351
+rna	family	paralogs	observed	0.011015	0.0076571	0.014775	166957	1274	0.10495
+rna	family	paralogs	within	0.010107	0.0068798	0.013898	166957	1274	0.10053
+rna	family	paralogs	shared	0.0093344	0.0054675	0.014012	169346	1274	0.096615
+rna	family	paralogs	individual	0.0016269	6.6416e-05	0.0034696	166957	1274	0.040335
+rna	family	paralogs	share_shared	0.83902	0.67859	0.99268	166957	1274	0.91598
+rna	family	paralogs	share_signal_single_person	0.91755	0.88768	0.93786	166957	1274	0.95789
+rna	family	paralogs	between_people	0.0036809	0.0024118	0.0054247	109326	1274	0.06067
+rna	family	paralogs	ratio_people_to_copies	0.42695	0.31	0.59313	109326	1274	0.65342
+rna	family	paralogs	between_people_phase_matched	0.0037322	0.0022731	0.0055742	53313	1274	0.061092
+rna	family	paralogs	ratio_people_to_copies_phase_matched	0.53016	0.32454	0.85071	53313	1274	0.72812
+rna	family	paralogs	between_people_owner	0.0048776	0.0035921	0.0064667	166957	1274	0.06984
+rna	family	paralogs	ratio_people_to_copies_owner	0.48261	0.35096	0.69811	166957	1274	0.6947
+rna	family	paralogs	observed_person	0.012851	0.0085673	0.017879	166957	1274	0.11336
+rna	family	SD	observed	0.010901	0.0074484	0.014896	144241	1229	0.10441
+rna	family	SD	within	0.0099928	0.0066222	0.013969	144241	1229	0.099964
+rna	family	SD	shared	0.009348	0.0054661	0.014102	146122	1229	0.096685
+rna	family	SD	individual	0.0015325	-5.9799e-05	0.0034041	144241	1229	0.039148
+rna	family	SD	share_shared	0.84664	0.67853	1.0058	144241	1229	0.92013
+rna	family	SD	share_signal_single_person	0.91668	0.88453	0.93812	144241	1229	0.95743
+rna	family	SD	between_people	0.0036578	0.0023296	0.0054808	95096	1229	0.06048
+rna	family	SD	ratio_people_to_copies	0.44259	0.3128	0.62445	95096	1229	0.66527
+rna	family	SD	between_people_phase_matched	0.0038239	0.0023199	0.0057557	46899	1229	0.061838
+rna	family	SD	ratio_people_to_copies_phase_matched	0.56193	0.33529	0.90641	46899	1229	0.74962
+rna	family	SD	between_people_owner	0.0049181	0.0035972	0.006558	144241	1229	0.070129
+rna	family	SD	ratio_people_to_copies_owner	0.49217	0.35404	0.72691	144241	1229	0.70155
+rna	family	SD	observed_person	0.012821	0.0084047	0.018011	144241	1229	0.11323
+rna	family	PHR	observed	0.013967	0.0042479	0.027805	22716	58	0.11818
+rna	family	PHR	within	0.012981	0.0034872	0.026167	22716	58	0.11393
+rna	family	PHR	shared	0.0088272	0.0013254	0.019999	23224	58	0.093953
+rna	family	PHR	individual	0.0041043	0.0017335	0.0073224	22716	58	0.064065
+rna	family	PHR	share_shared	0.68381	0.30109	0.79582	22716	58	0.82693
+rna	family	PHR	share_signal_single_person	0.92937	0.83722	0.95188	22716	58	0.96404
+rna	family	PHR	between_people	0.0043865	0.0015655	0.0081215	14230	58	0.066231
+rna	family	PHR	ratio_people_to_copies	0.26196	0.15221	0.58034	14230	58	0.51182
+rna	family	PHR	between_people_phase_matched	0.0014897	0.00043682	0.0029964	6414	58	0.038596
+rna	family	PHR	ratio_people_to_copies_phase_matched	0.14735	0.035391	0.75699	6414	58	0.38387
+rna	family	PHR	between_people_owner	0.0038972	0.0015354	0.0069003	22716	58	0.062428
+rna	family	PHR	ratio_people_to_copies_owner	0.30023	0.16808	0.66348	22716	58	0.54793
+rna	family	PHR	observed_person	0.013363	0.0040071	0.026528	22716	58	0.1156
+rna	family	paralogs, expressed	observed	0.1808	0.13192	0.24181	9037	246	0.42521
+rna	family	paralogs, expressed	within	0.17133	0.1227	0.23273	9037	246	0.41393
+rna	family	paralogs, expressed	shared	0.14185	0.098017	0.19687	9595	246	0.37663
+rna	family	paralogs, expressed	individual	0.045411	0.018163	0.081598	9037	246	0.2131
+rna	family	paralogs, expressed	share_shared	0.73496	0.61261	0.87578	9037	246	0.8573
+rna	family	paralogs, expressed	share_signal_single_person	0.94764	0.93069	0.96097	9037	246	0.97347
+rna	family	paralogs, expressed	between_people	0.071339	0.047678	0.10639	5568	246	0.26709
+rna	family	paralogs, expressed	ratio_people_to_copies	0.44922	0.32822	0.60593	5568	246	0.67024
+rna	family	paralogs, expressed	between_people_phase_matched	0.078913	0.049314	0.11634	2582	246	0.28091
+rna	family	paralogs, expressed	ratio_people_to_copies_phase_matched	0.52043	0.35239	0.75075	2582	246	0.72141
+rna	family	paralogs, expressed	between_people_owner	0.074999	0.055737	0.097101	9037	246	0.27386
+rna	family	paralogs, expressed	ratio_people_to_copies_owner	0.43773	0.33676	0.58235	9037	246	0.66161
+rna	family	paralogs, expressed	observed_person	0.19539	0.14419	0.25847	9037	246	0.44203
+rna	family	SD, expressed	observed	0.18034	0.1315	0.24361	8298	237	0.42466
+rna	family	SD, expressed	within	0.17085	0.12243	0.23388	8298	237	0.41334
+rna	family	SD, expressed	shared	0.14355	0.098331	0.20065	8835	237	0.37887
+rna	family	SD, expressed	individual	0.043828	0.015741	0.081308	8298	237	0.20935
+rna	family	SD, expressed	share_shared	0.74347	0.61356	0.89359	8298	237	0.86225
+rna	family	SD, expressed	share_signal_single_person	0.9474	0.92905	0.96123	8298	237	0.97334
+rna	family	SD, expressed	between_people	0.071679	0.04746	0.11037	5129	237	0.26773
+rna	family	SD, expressed	ratio_people_to_copies	0.46199	0.33427	0.64697	5129	237	0.6797
+rna	family	SD, expressed	between_people_phase_matched	0.081073	0.049434	0.1192	2392	237	0.28473
+rna	family	SD, expressed	ratio_people_to_copies_phase_matched	0.55847	0.37442	0.81211	2392	237	0.74731
+rna	family	SD, expressed	between_people_owner	0.075146	0.055779	0.098178	8298	237	0.27413
+rna	family	SD, expressed	ratio_people_to_copies_owner	0.43983	0.3354	0.59421	8298	237	0.66319
+rna	family	SD, expressed	observed_person	0.19613	0.14397	0.2625	8298	237	0.44287
+rna	family	PHR, expressed	observed	0.20059	0.12769	0.28256	739	16	0.44788
+rna	family	PHR, expressed	within	0.19141	0.11976	0.27221	739	16	0.4375
+rna	family	PHR, expressed	shared	0.10781	0.046965	0.17521	760	16	0.32834
+rna	family	PHR, expressed	individual	0.08267	0.054492	0.11532	739	16	0.28752
+rna	family	PHR, expressed	share_shared	0.5681	0.34886	0.70134	739	16	0.75372
+rna	family	PHR, expressed	share_signal_single_person	0.95421	0.93316	0.96593	739	16	0.97684
+rna	family	PHR, expressed	between_people	0.069565	0.041717	0.10789	439	16	0.26375
+rna	family	PHR, expressed	ratio_people_to_copies	0.29291	0.17156	0.53425	439	16	0.54121
+rna	family	PHR, expressed	between_people_phase_matched	0.046403	0.0069739	0.10117	190	16	0.21541
+rna	family	PHR, expressed	ratio_people_to_copies_phase_matched	0.19501	0.029699	0.60355	190	16	0.4416
+rna	family	PHR, expressed	between_people_owner	0.070747	0.047218	0.10173	739	16	0.26598
+rna	family	PHR, expressed	ratio_people_to_copies_owner	0.36961	0.22257	0.62503	739	16	0.60796
+rna	family	PHR, expressed	observed_person	0.16729	0.10492	0.24058	739	16	0.40901
+rna	family	immunoglobulin loci	observed	0.038903	0.00068733	0.12335	2462	32	0.19724
+rna	family	immunoglobulin loci	within	0.027586	0.00039342	0.08577	2462	32	0.16609
+rna	family	immunoglobulin loci	shared	0.045628	5.5437e-05	0.15285	2462	32	0.21361
+rna	family	immunoglobulin loci	individual	-0.018042	-0.068302	0.0053013	2462	32	0
+rna	family	immunoglobulin loci	share_shared	1.654	0.048657	1.9064	2462	32	1.2861
+rna	family	immunoglobulin loci	share_signal_single_person	0.7091	0.60677	0.84109	2462	32	0.84208
+rna	family	immunoglobulin loci	between_people	0.023187	0.00043599	0.064046	2079	32	0.15227
+rna	family	immunoglobulin loci	ratio_people_to_copies	0.81615	0.22459	3.2991	2079	32	0.90341
+rna	family	immunoglobulin loci	between_people_phase_matched	0.020573	0.00044222	0.062565	861	32	0.14343
+rna	family	immunoglobulin loci	ratio_people_to_copies_phase_matched	0.21563	0.018028	3.151	861	32	0.46436
+rna	family	immunoglobulin loci	between_people_owner	0.06996	0.00045805	0.21421	2462	32	0.2645
+rna	family	immunoglobulin loci	ratio_people_to_copies_owner	2.536	0.346	13.913	2462	32	1.5925
+rna	family	immunoglobulin loci	observed_person	0.065824	0.0016101	0.20099	2462	32	0.25656
+rna	family	identity < 96%	observed	0.007693	0.00227	0.015069	20869	404	0.08771
+rna	family	identity < 96%	within	0.0071302	0.0017857	0.01448	20869	404	0.08444
+rna	family	identity < 96%	shared	0.0094747	0.0017642	0.022077	21109	404	0.097338
+rna	family	identity < 96%	individual	-0.00055257	-0.003626	0.001906	20869	404	0
+rna	family	identity < 96%	share_shared	1.0775	0.68688	1.4095	20869	404	1.038
+rna	family	identity < 96%	share_signal_single_person	0.92684	0.78129	0.96018	20869	404	0.96272
+rna	family	identity < 96%	between_people	0.0025682	0.00063196	0.0060067	11626	404	0.050677
+rna	family	identity < 96%	ratio_people_to_copies	0.40657	0.099776	1.3876	11626	404	0.63763
+rna	family	identity < 96%	between_people_phase_matched	0.00074972	0.00023459	0.0013734	7189	404	0.027381
+rna	family	identity < 96%	ratio_people_to_copies_phase_matched	0.29695	0.16613	0.61832	7189	404	0.54494
+rna	family	identity < 96%	between_people_owner	0.0016869	0.00066555	0.0029663	20869	404	0.041072
+rna	family	identity < 96%	ratio_people_to_copies_owner	0.23659	0.096984	0.81586	20869	404	0.48641
+rna	family	identity < 96%	observed_person	0.011728	0.0033099	0.024877	20869	404	0.1083
+rna	family	identity 96 - 98%	observed	0.01602	0.0092597	0.025237	30995	425	0.12657
+rna	family	identity 96 - 98%	within	0.014954	0.0083331	0.024069	30995	425	0.12229
+rna	family	identity 96 - 98%	shared	0.010159	0.005004	0.01659	31436	425	0.10079
+rna	family	identity 96 - 98%	individual	0.004446	8.9561e-05	0.0095248	30995	425	0.066678
+rna	family	identity 96 - 98%	share_shared	0.70269	0.47975	0.99383	30995	425	0.83827
+rna	family	identity 96 - 98%	share_signal_single_person	0.93345	0.89495	0.95635	30995	425	0.96615
+rna	family	identity 96 - 98%	between_people	0.0046094	0.0019617	0.009203	20924	425	0.067893
+rna	family	identity 96 - 98%	ratio_people_to_copies	0.40461	0.27911	0.51406	20924	425	0.63609
+rna	family	identity 96 - 98%	between_people_phase_matched	0.0037391	0.0018138	0.0064748	11394	425	0.061148
+rna	family	identity 96 - 98%	ratio_people_to_copies_phase_matched	0.38214	0.22556	0.56763	11394	425	0.61818
+rna	family	identity 96 - 98%	between_people_owner	0.0048136	0.002769	0.0075864	30995	425	0.06938
+rna	family	identity 96 - 98%	ratio_people_to_copies_owner	0.32189	0.24758	0.42188	30995	425	0.56735
+rna	family	identity 96 - 98%	observed_person	0.014109	0.007758	0.021658	30995	425	0.11878
+rna	family	identity 98 - 99%	observed	0.010277	0.0070566	0.013494	59238	453	0.10138
+rna	family	identity 98 - 99%	within	0.009012	0.0059952	0.01205	59238	453	0.094932
+rna	family	identity 98 - 99%	shared	0.0084592	0.0049975	0.012122	60427	453	0.091974
+rna	family	identity 98 - 99%	individual	2.4513e-05	-0.0027104	0.0024033	59238	453	0.0049511
+rna	family	identity 98 - 99%	share_shared	0.99728	0.73002	1.2936	59238	453	0.99864
+rna	family	identity 98 - 99%	share_signal_single_person	0.87691	0.84021	0.90339	59238	453	0.93643
+rna	family	identity 98 - 99%	between_people	0.0050402	0.0032197	0.0075539	39369	453	0.070994
+rna	family	identity 98 - 99%	ratio_people_to_copies	0.5139	0.35019	0.797	39369	453	0.71686
+rna	family	identity 98 - 99%	between_people_phase_matched	0.0070102	0.0032219	0.012162	18610	453	0.083727
+rna	family	identity 98 - 99%	ratio_people_to_copies_phase_matched	0.79832	0.39353	1.5128	18610	453	0.89349
+rna	family	identity 98 - 99%	between_people_owner	0.0072744	0.004531	0.010724	59238	453	0.08529
+rna	family	identity 98 - 99%	ratio_people_to_copies_owner	0.80719	0.5185	1.2644	59238	453	0.89844
+rna	family	identity 98 - 99%	observed_person	0.01265	0.0082373	0.01725	59238	453	0.11247
+rna	family	identity 99 - 99.5%	observed	0.0044138	0.0020134	0.0078137	44734	295	0.066436
+rna	family	identity 99 - 99.5%	within	0.0037055	0.0014492	0.0071041	44734	295	0.060873
+rna	family	identity 99 - 99.5%	shared	0.0035043	0.00086577	0.0074843	45080	295	0.059197
+rna	family	identity 99 - 99.5%	individual	0.00087908	-0.00054129	0.0020633	44734	295	0.029649
+rna	family	identity 99 - 99.5%	share_shared	0.76276	0.406	1.2006	44734	295	0.87336
+rna	family	identity 99 - 99.5%	share_signal_single_person	0.83953	0.70309	0.90424	44734	295	0.91626
+rna	family	identity 99 - 99.5%	between_people	0.003264	0.0015101	0.0054929	28676	295	0.057131
+rna	family	identity 99 - 99.5%	ratio_people_to_copies	0.96483	0.42045	3.9119	28676	295	0.98226
+rna	family	identity 99 - 99.5%	between_people_phase_matched	0.003608	0.00088405	0.0081805	11162	295	0.060067
+rna	family	identity 99 - 99.5%	ratio_people_to_copies_phase_matched	1.9156	0.66586	8.372	11162	295	1.384
+rna	family	identity 99 - 99.5%	between_people_owner	0.0059134	0.0026963	0.010572	44734	295	0.076898
+rna	family	identity 99 - 99.5%	ratio_people_to_copies_owner	1.5958	0.71643	4.0809	44734	295	1.2633
+rna	family	identity 99 - 99.5%	observed_person	0.0063366	0.0026833	0.011693	44734	295	0.079603
+rna	family	identity >= 99.5%	observed	0.024197	0.0065971	0.052335	11121	168	0.15555
+rna	family	identity >= 99.5%	within	0.023296	0.0058029	0.051143	11121	168	0.15263
+rna	family	identity >= 99.5%	shared	0.023449	0.0057798	0.052133	11294	168	0.15313
+rna	family	identity >= 99.5%	individual	0.0019922	-0.0050922	0.0087471	11121	168	0.044634
+rna	family	identity >= 99.5%	share_shared	0.91448	0.49615	1.2218	11121	168	0.95629
+rna	family	identity >= 99.5%	share_signal_single_person	0.96276	0.90072	0.97732	11121	168	0.9812
+rna	family	identity >= 99.5%	between_people	0.0039917	0.0018316	0.0067439	8731	168	0.06318
+rna	family	identity >= 99.5%	ratio_people_to_copies	0.18808	0.055999	0.78068	8731	168	0.43368
+rna	family	identity >= 99.5%	between_people_phase_matched	0.0025837	0.00033511	0.0055036	4958	168	0.05083
+rna	family	identity >= 99.5%	ratio_people_to_copies_phase_matched	0.10912	0.011411	0.76763	4958	168	0.33033
+rna	family	identity >= 99.5%	between_people_owner	0.0083751	0.003716	0.014031	11121	168	0.091515
+rna	family	identity >= 99.5%	ratio_people_to_copies_owner	0.35951	0.1203	1.3912	11121	168	0.59959
+rna	family	identity >= 99.5%	observed_person	0.030881	0.0094985	0.065641	11121	168	0.17573
+rna	family	expressed, identity < 96%	observed	0.15726	0.062189	0.28593	662	43	0.39656
+rna	family	expressed, identity < 96%	within	0.14951	0.054568	0.27743	662	43	0.38666
+rna	family	expressed, identity < 96%	shared	0.14668	0.050136	0.26907	702	43	0.38298
+rna	family	expressed, identity < 96%	individual	0.014454	-0.023895	0.061606	662	43	0.12023
+rna	family	expressed, identity < 96%	share_shared	0.90332	0.70957	1.2074	662	43	0.95043
+rna	family	expressed, identity < 96%	share_signal_single_person	0.95072	0.87948	0.97197	662	43	0.97505
+rna	family	expressed, identity < 96%	between_people	0.08279	0.030848	0.17889	453	43	0.28773
+rna	family	expressed, identity < 96%	ratio_people_to_copies	0.34258	0.09416	1.2742	453	43	0.58531
+rna	family	expressed, identity < 96%	between_people_phase_matched	0.022773	0.008631	0.04021	277	43	0.15091
+rna	family	expressed, identity < 96%	ratio_people_to_copies_phase_matched	0.22566	0.11477	0.42193	277	43	0.47503
+rna	family	expressed, identity < 96%	between_people_owner	0.037583	0.016375	0.064428	662	43	0.19386
+rna	family	expressed, identity < 96%	ratio_people_to_copies_owner	0.25138	0.11148	0.667	662	43	0.50138
+rna	family	expressed, identity < 96%	observed_person	0.18852	0.08602	0.31605	662	43	0.43419
+rna	family	expressed, identity 96 - 98%	observed	0.27213	0.16191	0.43372	1793	83	0.52166
+rna	family	expressed, identity 96 - 98%	within	0.26181	0.15242	0.42374	1793	83	0.51167
+rna	family	expressed, identity 96 - 98%	shared	0.14835	0.088007	0.22791	1937	83	0.38517
+rna	family	expressed, identity 96 - 98%	individual	0.10838	0.037541	0.2081	1793	83	0.32921
+rna	family	expressed, identity 96 - 98%	share_shared	0.58604	0.43807	0.7909	1793	83	0.76553
+rna	family	expressed, identity 96 - 98%	share_signal_single_person	0.96208	0.93807	0.9761	1793	83	0.98086
+rna	family	expressed, identity 96 - 98%	between_people	0.10334	0.042882	0.21177	857	83	0.32147
+rna	family	expressed, identity 96 - 98%	ratio_people_to_copies	0.39493	0.23557	0.539	857	83	0.62844
+rna	family	expressed, identity 96 - 98%	between_people_phase_matched	0.098324	0.037057	0.19223	529	83	0.31357
+rna	family	expressed, identity 96 - 98%	ratio_people_to_copies_phase_matched	0.42765	0.20626	0.66349	529	83	0.65395
+rna	family	expressed, identity 96 - 98%	between_people_owner	0.091297	0.049243	0.14748	1793	83	0.30215
+rna	family	expressed, identity 96 - 98%	ratio_people_to_copies_owner	0.34872	0.25607	0.46697	1793	83	0.59052
+rna	family	expressed, identity 96 - 98%	observed_person	0.20988	0.1345	0.31224	1793	83	0.45813
+rna	family	expressed, identity 98 - 99%	observed	0.13661	0.09696	0.17922	4546	103	0.36961
+rna	family	expressed, identity 98 - 99%	within	0.12617	0.087257	0.16818	4546	103	0.3552
+rna	family	expressed, identity 98 - 99%	shared	0.11081	0.06877	0.15456	4844	103	0.33288
+rna	family	expressed, identity 98 - 99%	individual	0.012538	-0.012962	0.037109	4546	103	0.11197
+rna	family	expressed, identity 98 - 99%	share_shared	0.90063	0.70074	1.111	4546	103	0.94901
+rna	family	expressed, identity 98 - 99%	share_signal_single_person	0.92355	0.8981	0.94018	4546	103	0.96101
+rna	family	expressed, identity 98 - 99%	between_people	0.053742	0.039122	0.071536	2969	103	0.23182
+rna	family	expressed, identity 98 - 99%	ratio_people_to_copies	0.4868	0.34476	0.71673	2969	103	0.69771
+rna	family	expressed, identity 98 - 99%	between_people_phase_matched	0.08664	0.04786	0.13813	1316	103	0.29435
+rna	family	expressed, identity 98 - 99%	ratio_people_to_copies_phase_matched	0.685	0.37945	1.1362	1316	103	0.82765
+rna	family	expressed, identity 98 - 99%	between_people_owner	0.074384	0.050607	0.1066	4546	103	0.27273
+rna	family	expressed, identity 98 - 99%	ratio_people_to_copies_owner	0.58955	0.36881	0.97049	4546	103	0.76782
+rna	family	expressed, identity 98 - 99%	observed_person	0.16266	0.11554	0.21322	4546	103	0.40331
+rna	family	expressed, identity 99 - 99.5%	observed	0.093182	0.0517	0.14627	1646	47	0.30526
+rna	family	expressed, identity 99 - 99.5%	within	0.084444	0.04331	0.13754	1646	47	0.29059
+rna	family	expressed, identity 99 - 99.5%	shared	0.064579	0.03257	0.11512	1688	47	0.25412
+rna	family	expressed, identity 99 - 99.5%	individual	0.022685	0.002051	0.045366	1646	47	0.15062
+rna	family	expressed, identity 99 - 99.5%	share_shared	0.73136	0.5348	0.96698	1646	47	0.8552
+rna	family	expressed, identity 99 - 99.5%	share_signal_single_person	0.90624	0.84135	0.93938	1646	47	0.95196
+rna	family	expressed, identity 99 - 99.5%	between_people	0.089584	0.044109	0.1508	1008	47	0.29931
+rna	family	expressed, identity 99 - 99.5%	ratio_people_to_copies	1.3258	0.55321	4.4029	1008	47	1.1514
+rna	family	expressed, identity 99 - 99.5%	between_people_phase_matched	0.070566	0.028562	0.12213	320	47	0.26564
+rna	family	expressed, identity 99 - 99.5%	ratio_people_to_copies_phase_matched	1.4064	0.72555	10.222	320	47	1.1859
+rna	family	expressed, identity 99 - 99.5%	between_people_owner	0.081724	0.05668	0.11469	1646	47	0.28587
+rna	family	expressed, identity 99 - 99.5%	ratio_people_to_copies_owner	0.96778	0.52862	1.9914	1646	47	0.98376
+rna	family	expressed, identity 99 - 99.5%	observed_person	0.11167	0.071499	0.16964	1646	47	0.33418
+rna	family	expressed, identity >= 99.5%	observed	0.23519	0.10181	0.39528	390	35	0.48497
+rna	family	expressed, identity >= 99.5%	within	0.22699	0.093792	0.38747	390	35	0.47644
+rna	family	expressed, identity >= 99.5%	shared	0.28762	0.088115	0.56058	424	35	0.53631
+rna	family	expressed, identity >= 99.5%	individual	0.038902	-0.021776	0.098156	390	35	0.19724
+rna	family	expressed, identity >= 99.5%	share_shared	0.82862	0.56674	1.1132	390	35	0.91029
+rna	family	expressed, identity >= 99.5%	share_signal_single_person	0.96514	0.92212	0.97921	390	35	0.98241
+rna	family	expressed, identity >= 99.5%	between_people	0.055646	0.029879	0.082377	281	35	0.23589
+rna	family	expressed, identity >= 99.5%	ratio_people_to_copies	0.39169	0.16004	1.0593	281	35	0.62585
+rna	family	expressed, identity >= 99.5%	between_people_phase_matched	0.051449	0.0099685	0.10587	140	35	0.22682
+rna	family	expressed, identity >= 99.5%	ratio_people_to_copies_phase_matched	0.31749	0.048935	1.4768	140	35	0.56346
+rna	family	expressed, identity >= 99.5%	between_people_owner	0.086256	0.056568	0.11699	390	35	0.29369
+rna	family	expressed, identity >= 99.5%	ratio_people_to_copies_owner	0.38	0.18088	1.0434	390	35	0.61644
+rna	family	expressed, identity >= 99.5%	observed_person	0.36486	0.14586	0.66487	390	35	0.60403
+rna	unit	paralogs	observed	0.012554	0.0084301	0.017678	166957	1274	0.11205
+rna	unit	paralogs	within	0.011593	0.007663	0.016493	166957	1274	0.10767
+rna	unit	paralogs	shared	0.0090616	0.005952	0.012527	169346	1274	0.095193
+rna	unit	paralogs	individual	0.0033709	0.0016146	0.0057149	166957	1274	0.058059
+rna	unit	paralogs	share_shared	0.70924	0.59527	0.84036	166957	1274	0.84216
+rna	unit	paralogs	share_signal_single_person	0.92344	0.89654	0.9433	166957	1274	0.96096
+rna	unit	paralogs	between_people	0.0053133	0.0031159	0.0084939	109326	1274	0.072892
+rna	unit	paralogs	ratio_people_to_copies	0.50561	0.38881	0.69569	109326	1274	0.71106
+rna	unit	paralogs	between_people_phase_matched	0.0043775	0.0024692	0.0066713	53313	1274	0.066163
+rna	unit	paralogs	ratio_people_to_copies_phase_matched	0.48019	0.34815	0.6803	53313	1274	0.69295
+rna	unit	paralogs	between_people_owner	0.005728	0.0039173	0.0079034	166957	1274	0.075683
+rna	unit	paralogs	ratio_people_to_copies_owner	0.49408	0.3833	0.67839	166957	1274	0.70291
+rna	unit	paralogs	observed_person	0.013002	0.009064	0.017765	166957	1274	0.11402
+rna	unit	SD	observed	0.01302	0.0082136	0.018674	144241	1229	0.1141
+rna	unit	SD	within	0.012028	0.007379	0.017499	144241	1229	0.10967
+rna	unit	SD	shared	0.0096656	0.0061163	0.013613	146122	1229	0.098314
+rna	unit	SD	individual	0.0033492	0.001285	0.0059858	144241	1229	0.057872
+rna	unit	SD	share_shared	0.72156	0.59492	0.8686	144241	1229	0.84945
+rna	unit	SD	share_signal_single_person	0.92385	0.89372	0.94524	144241	1229	0.96117
+rna	unit	SD	between_people	0.0057963	0.0032646	0.0093542	95096	1229	0.076134
+rna	unit	SD	ratio_people_to_copies	0.54274	0.41333	0.77429	95096	1229	0.73671
+rna	unit	SD	between_people_phase_matched	0.0047957	0.0026386	0.0073208	46899	1229	0.069251
+rna	unit	SD	ratio_people_to_copies_phase_matched	0.53633	0.39429	0.77676	46899	1229	0.73235
+rna	unit	SD	between_people_owner	0.0062702	0.0041849	0.0086783	144241	1229	0.079184
+rna	unit	SD	ratio_people_to_copies_owner	0.52128	0.39739	0.73887	144241	1229	0.72199
+rna	unit	SD	observed_person	0.013846	0.0091468	0.019172	144241	1229	0.11767
+rna	unit	PHR	observed	0.0095978	0.0042287	0.017538	22716	58	0.097969
+rna	unit	PHR	within	0.0088288	0.0037425	0.016373	22716	58	0.093962
+rna	unit	PHR	shared	0.0052613	0.0018968	0.010496	23224	58	0.072535
+rna	unit	PHR	individual	0.0035085	0.0014342	0.0060742	22716	58	0.059233
+rna	unit	PHR	share_shared	0.6026	0.43781	0.71988	22716	58	0.77628
+rna	unit	PHR	share_signal_single_person	0.91987	0.87185	0.94021	22716	58	0.9591
+rna	unit	PHR	between_people	0.002085	0.0010336	0.0042275	14230	58	0.045661
+rna	unit	PHR	ratio_people_to_copies	0.22261	0.13073	0.49351	14230	58	0.47182
+rna	unit	PHR	between_people_phase_matched	0.0013196	0.00044059	0.0029527	6414	58	0.036327
+rna	unit	PHR	ratio_people_to_copies_phase_matched	0.12697	0.046209	0.60824	6414	58	0.35633
+rna	unit	PHR	between_people_owner	0.0022853	0.0012874	0.003778	22716	58	0.047805
+rna	unit	PHR	ratio_people_to_copies_owner	0.25884	0.17017	0.47358	22716	58	0.50877
+rna	unit	PHR	observed_person	0.0076892	0.0036905	0.01406	22716	58	0.087688
+rna	unit	paralogs, expressed	observed	0.21925	0.15918	0.29669	9037	246	0.46824
+rna	unit	paralogs, expressed	within	0.20728	0.14776	0.28439	9037	246	0.45528
+rna	unit	paralogs, expressed	shared	0.15834	0.11077	0.21316	9595	246	0.39792
+rna	unit	paralogs, expressed	individual	0.056973	0.025808	0.10116	9037	246	0.23869
+rna	unit	paralogs, expressed	share_shared	0.72514	0.60635	0.85982	9037	246	0.85155
+rna	unit	paralogs, expressed	share_signal_single_person	0.94539	0.92421	0.96039	9037	246	0.97231
+rna	unit	paralogs, expressed	between_people	0.098072	0.066401	0.15296	5568	246	0.31316
+rna	unit	paralogs, expressed	ratio_people_to_copies	0.49503	0.37522	0.6906	5568	246	0.70358
+rna	unit	paralogs, expressed	between_people_phase_matched	0.084523	0.05661	0.12523	2582	246	0.29073
+rna	unit	paralogs, expressed	ratio_people_to_copies_phase_matched	0.46744	0.33217	0.66836	2582	246	0.6837
+rna	unit	paralogs, expressed	between_people_owner	0.09984	0.07846	0.12676	9037	246	0.31597
+rna	unit	paralogs, expressed	ratio_people_to_copies_owner	0.48167	0.36967	0.66905	9037	246	0.69403
+rna	unit	paralogs, expressed	observed_person	0.21914	0.16274	0.28313	9037	246	0.46812
+rna	unit	SD, expressed	observed	0.21515	0.15152	0.29807	8298	237	0.46384
+rna	unit	SD, expressed	within	0.20306	0.13944	0.28676	8298	237	0.45062
+rna	unit	SD, expressed	shared	0.15842	0.10706	0.21737	8835	237	0.39801
+rna	unit	SD, expressed	individual	0.053655	0.019901	0.1024	8298	237	0.23163
+rna	unit	SD, expressed	share_shared	0.73577	0.60458	0.88591	8298	237	0.85777
+rna	unit	SD, expressed	share_signal_single_person	0.9438	0.91904	0.96077	8298	237	0.97149
+rna	unit	SD, expressed	between_people	0.10144	0.067491	0.16296	5129	237	0.31849
+rna	unit	SD, expressed	ratio_people_to_copies	0.53248	0.40192	0.77223	5129	237	0.72971
+rna	unit	SD, expressed	between_people_phase_matched	0.088478	0.059784	0.13483	2392	237	0.29745
+rna	unit	SD, expressed	ratio_people_to_copies_phase_matched	0.52536	0.38308	0.77209	2392	237	0.72481
+rna	unit	SD, expressed	between_people_owner	0.10352	0.080915	0.13255	8298	237	0.32174
+rna	unit	SD, expressed	ratio_people_to_copies_owner	0.5098	0.38611	0.73171	8298	237	0.714
+rna	unit	SD, expressed	observed_person	0.21978	0.15803	0.29288	8298	237	0.46881
+rna	unit	PHR, expressed	observed	0.26528	0.14564	0.37634	739	16	0.51505
+rna	unit	PHR, expressed	within	0.25463	0.13805	0.363	739	16	0.50461
+rna	unit	PHR, expressed	shared	0.15752	0.075848	0.24292	760	16	0.39689
+rna	unit	PHR, expressed	individual	0.094232	0.047928	0.13194	739	16	0.30697
+rna	unit	PHR, expressed	share_shared	0.62992	0.47314	0.75009	739	16	0.79368
+rna	unit	PHR, expressed	share_signal_single_person	0.95986	0.94544	0.96605	739	16	0.97973
+rna	unit	PHR, expressed	between_people	0.058733	0.047731	0.083113	439	16	0.24235
+rna	unit	PHR, expressed	ratio_people_to_copies	0.20463	0.1185	0.47815	439	16	0.45236
+rna	unit	PHR, expressed	between_people_phase_matched	0.034733	0.014089	0.074228	190	16	0.18637
+rna	unit	PHR, expressed	ratio_people_to_copies_phase_matched	0.10307	0.032809	0.51401	190	16	0.32104
+rna	unit	PHR, expressed	between_people_owner	0.058519	0.048194	0.073118	739	16	0.24191
+rna	unit	PHR, expressed	ratio_people_to_copies_owner	0.22982	0.15057	0.44746	739	16	0.4794
+rna	unit	PHR, expressed	observed_person	0.21162	0.1262	0.30459	739	16	0.46003
+rna	unit	immunoglobulin loci	observed	0.072227	0.0010743	0.24854	2462	32	0.26875
+rna	unit	immunoglobulin loci	within	0.050299	0.00092302	0.1711	2462	32	0.22427
+rna	unit	immunoglobulin loci	shared	0.090979	-2.1516e-05	0.32513	2462	32	0.30163
+rna	unit	immunoglobulin loci	individual	-0.04068	-0.15079	0.0049819	2462	32	0
+rna	unit	immunoglobulin loci	share_shared	1.8088	-0.0095209	1.9124	2462	32	1.3449
+rna	unit	immunoglobulin loci	share_signal_single_person	0.6964	0.68741	0.89633	2462	32	0.83451
+rna	unit	immunoglobulin loci	between_people	0.015798	0.0011309	0.045149	2079	32	0.12569
+rna	unit	immunoglobulin loci	ratio_people_to_copies	0.38255	0.22414	3.3676	2079	32	0.6185
+rna	unit	immunoglobulin loci	between_people_phase_matched	0.015214	0.0010262	0.059366	861	32	0.12334
+rna	unit	immunoglobulin loci	ratio_people_to_copies_phase_matched	0.18405	0.017185	3.2019	861	32	0.42902
+rna	unit	immunoglobulin loci	between_people_owner	0.03628	0.00097069	0.098298	2462	32	0.19047
+rna	unit	immunoglobulin loci	ratio_people_to_copies_owner	0.72129	0.34261	14.248	2462	32	0.84929
+rna	unit	immunoglobulin loci	observed_person	0.11452	0.0012806	0.39394	2462	32	0.3384
+rna	unit	identity < 96%	observed	0.0086749	0.0020583	0.01822	20869	404	0.093139
+rna	unit	identity < 96%	within	0.0081401	0.0016622	0.017748	20869	404	0.090223
+rna	unit	identity < 96%	shared	0.0067743	0.0015337	0.014522	21109	404	0.082306
+rna	unit	identity < 96%	individual	0.0016768	3.6349e-05	0.0043612	20869	404	0.040949
+rna	unit	identity < 96%	share_shared	0.79401	0.64365	0.9812	20869	404	0.89107
+rna	unit	identity < 96%	share_signal_single_person	0.93835	0.79912	0.96583	20869	404	0.96869
+rna	unit	identity < 96%	between_people	0.0034087	0.00098293	0.0069024	11626	404	0.058384
+rna	unit	identity < 96%	ratio_people_to_copies	0.25767	0.090865	1.1351	11626	404	0.50761
+rna	unit	identity < 96%	between_people_phase_matched	0.0016166	0.00036468	0.0038155	7189	404	0.040207
+rna	unit	identity < 96%	ratio_people_to_copies_phase_matched	0.2701	0.20298	0.64345	7189	404	0.51971
+rna	unit	identity < 96%	between_people_owner	0.0021815	0.00068692	0.0044858	20869	404	0.046706
+rna	unit	identity < 96%	ratio_people_to_copies_owner	0.26799	0.12306	0.72446	20869	404	0.51768
+rna	unit	identity < 96%	observed_person	0.0092942	0.0029082	0.019127	20869	404	0.096407
+rna	unit	identity 96 - 98%	observed	0.02446	0.010327	0.045751	30995	425	0.1564
+rna	unit	identity 96 - 98%	within	0.023376	0.0094633	0.044449	30995	425	0.15289
+rna	unit	identity 96 - 98%	shared	0.016849	0.0071045	0.029572	31436	425	0.1298
+rna	unit	identity 96 - 98%	individual	0.0063716	-0.0013448	0.018055	30995	425	0.079823
+rna	unit	identity 96 - 98%	share_shared	0.72743	0.50914	1.0928	30995	425	0.85289
+rna	unit	identity 96 - 98%	share_signal_single_person	0.95566	0.90897	0.97555	30995	425	0.97758
+rna	unit	identity 96 - 98%	between_people	0.0086531	0.0019068	0.022623	20924	425	0.093022
+rna	unit	identity 96 - 98%	ratio_people_to_copies	0.44879	0.30251	0.53409	20924	425	0.66992
+rna	unit	identity 96 - 98%	between_people_phase_matched	0.0079748	0.0025365	0.016652	11394	425	0.089302
+rna	unit	identity 96 - 98%	ratio_people_to_copies_phase_matched	0.52385	0.31793	0.75261	11394	425	0.72377
+rna	unit	identity 96 - 98%	between_people_owner	0.0066895	0.0028081	0.013354	30995	425	0.08179
+rna	unit	identity 96 - 98%	ratio_people_to_copies_owner	0.28617	0.19676	0.4096	30995	425	0.53495
+rna	unit	identity 96 - 98%	observed_person	0.022132	0.010173	0.038558	30995	425	0.14877
+rna	unit	identity 98 - 99%	observed	0.012552	0.0079764	0.017602	59238	453	0.11204
+rna	unit	identity 98 - 99%	within	0.01126	0.0068534	0.016196	59238	453	0.10611
+rna	unit	identity 98 - 99%	shared	0.0093247	0.0054081	0.013933	60427	453	0.096564
+rna	unit	identity 98 - 99%	individual	0.0028111	0.00088351	0.0046617	59238	453	0.05302
+rna	unit	identity 98 - 99%	share_shared	0.75034	0.5933	0.90768	59238	453	0.86622
+rna	unit	identity 98 - 99%	share_signal_single_person	0.89704	0.86057	0.91942	59238	453	0.94712
+rna	unit	identity 98 - 99%	between_people	0.0053483	0.0028943	0.0085548	39369	453	0.073132
+rna	unit	identity 98 - 99%	ratio_people_to_copies	0.53813	0.32289	0.88162	39369	453	0.73357
+rna	unit	identity 98 - 99%	between_people_phase_matched	0.0051235	0.0027158	0.0082062	18610	453	0.071578
+rna	unit	identity 98 - 99%	ratio_people_to_copies_phase_matched	0.475	0.26575	0.9133	18610	453	0.6892
+rna	unit	identity 98 - 99%	between_people_owner	0.0076433	0.0047423	0.011547	59238	453	0.087426
+rna	unit	identity 98 - 99%	ratio_people_to_copies_owner	0.67883	0.42189	1.113	59238	453	0.82391
+rna	unit	identity 98 - 99%	observed_person	0.013984	0.0089814	0.020389	59238	453	0.11825
+rna	unit	identity 99 - 99.5%	observed	0.0073539	0.0023034	0.013795	44734	295	0.085755
+rna	unit	identity 99 - 99.5%	within	0.0066287	0.0018433	0.01257	44734	295	0.081417
+rna	unit	identity 99 - 99.5%	shared	0.0033715	0.0012908	0.0062093	45080	295	0.058064
+rna	unit	identity 99 - 99.5%	individual	0.0033207	0.00060945	0.0070905	44734	295	0.057626
+rna	unit	identity 99 - 99.5%	share_shared	0.49903	0.35065	0.73439	44734	295	0.70642
+rna	unit	identity 99 - 99.5%	share_signal_single_person	0.90138	0.80628	0.92627	44734	295	0.94941
+rna	unit	identity 99 - 99.5%	between_people	0.0044191	0.0015465	0.0077678	28676	295	0.066476
+rna	unit	identity 99 - 99.5%	ratio_people_to_copies	0.77683	0.46451	3.3907	28676	295	0.88138
+rna	unit	identity 99 - 99.5%	between_people_phase_matched	0.0027581	0.00031536	0.0072833	11162	295	0.052517
+rna	unit	identity 99 - 99.5%	ratio_people_to_copies_phase_matched	0.58688	0.50755	3.1451	11162	295	0.76608
+rna	unit	identity 99 - 99.5%	between_people_owner	0.0045476	0.0016378	0.0080575	44734	295	0.067436
+rna	unit	identity 99 - 99.5%	ratio_people_to_copies_owner	0.68605	0.40399	1.5302	44734	295	0.82828
+rna	unit	identity 99 - 99.5%	observed_person	0.0062122	0.0026023	0.010973	44734	295	0.078818
+rna	unit	identity >= 99.5%	observed	0.0075819	0.0030909	0.013828	11121	168	0.087074
+rna	unit	identity >= 99.5%	within	0.0069802	0.00266	0.01306	11121	168	0.083547
+rna	unit	identity >= 99.5%	shared	0.012967	0.0026204	0.031717	11294	168	0.11387
+rna	unit	identity >= 99.5%	individual	0.0013697	-0.0015812	0.004323	11121	168	0.03701
+rna	unit	identity >= 99.5%	share_shared	0.80377	0.45093	1.265	11121	168	0.89653
+rna	unit	identity >= 99.5%	share_signal_single_person	0.92064	0.84019	0.95353	11121	168	0.9595
+rna	unit	identity >= 99.5%	between_people	0.0026244	0.0011532	0.0045278	8731	168	0.051229
+rna	unit	identity >= 99.5%	ratio_people_to_copies	0.61531	0.38243	1.1744	8731	168	0.78442
+rna	unit	identity >= 99.5%	between_people_phase_matched	0.00095957	0.00030086	0.0020644	4958	168	0.030977
+rna	unit	identity >= 99.5%	ratio_people_to_copies_phase_matched	0.29112	0.067412	1.1348	4958	168	0.53955
+rna	unit	identity >= 99.5%	between_people_owner	0.0042493	0.0018509	0.0072224	11121	168	0.065186
+rna	unit	identity >= 99.5%	ratio_people_to_copies_owner	0.60876	0.32161	1.1496	11121	168	0.78023
+rna	unit	identity >= 99.5%	observed_person	0.016361	0.0049325	0.037338	11121	168	0.12791
+rna	unit	expressed, identity < 96%	observed	0.25869	0.067672	0.48581	662	43	0.50862
+rna	unit	expressed, identity < 96%	within	0.24902	0.059432	0.47629	662	43	0.49902
+rna	unit	expressed, identity < 96%	shared	0.2011	0.054379	0.35661	702	43	0.44844
+rna	unit	expressed, identity < 96%	individual	0.047836	-0.0030471	0.12902	662	43	0.21871
+rna	unit	expressed, identity < 96%	share_shared	0.8079	0.66706	1.037	662	43	0.89883
+rna	unit	expressed, identity < 96%	share_signal_single_person	0.96261	0.86934	0.98005	662	43	0.98113
+rna	unit	expressed, identity < 96%	between_people	0.081014	0.028416	0.14037	453	43	0.28463
+rna	unit	expressed, identity < 96%	ratio_people_to_copies	0.24434	0.079184	1.1732	453	43	0.49431
+rna	unit	expressed, identity < 96%	between_people_phase_matched	0.035482	0.0086503	0.068191	277	43	0.18837
+rna	unit	expressed, identity < 96%	ratio_people_to_copies_phase_matched	0.24041	0.12957	0.54828	277	43	0.49032
+rna	unit	expressed, identity < 96%	between_people_owner	0.063358	0.021894	0.10136	662	43	0.25171
+rna	unit	expressed, identity < 96%	ratio_people_to_copies_owner	0.25443	0.10562	0.72252	662	43	0.50441
+rna	unit	expressed, identity < 96%	observed_person	0.26559	0.09616	0.44025	662	43	0.51535
+rna	unit	expressed, identity 96 - 98%	observed	0.40913	0.20042	0.74051	1793	83	0.63963
+rna	unit	expressed, identity 96 - 98%	within	0.39674	0.18842	0.72813	1793	83	0.62988
+rna	unit	expressed, identity 96 - 98%	shared	0.27111	0.1314	0.44299	1937	83	0.52068
+rna	unit	expressed, identity 96 - 98%	individual	0.10519	-0.030001	0.30416	1793	83	0.32434
+rna	unit	expressed, identity 96 - 98%	share_shared	0.73486	0.5112	1.1163	1793	83	0.85724
+rna	unit	expressed, identity 96 - 98%	share_signal_single_person	0.96972	0.93918	0.98382	1793	83	0.98474
+rna	unit	expressed, identity 96 - 98%	between_people	0.20272	0.051026	0.52786	857	83	0.45025
+rna	unit	expressed, identity 96 - 98%	ratio_people_to_copies	0.44121	0.2783	0.51543	857	83	0.66424
+rna	unit	expressed, identity 96 - 98%	between_people_phase_matched	0.16142	0.06381	0.33876	529	83	0.40178
+rna	unit	expressed, identity 96 - 98%	ratio_people_to_copies_phase_matched	0.50906	0.29491	0.73578	529	83	0.71348
+rna	unit	expressed, identity 96 - 98%	between_people_owner	0.10987	0.050612	0.21983	1793	83	0.33147
+rna	unit	expressed, identity 96 - 98%	ratio_people_to_copies_owner	0.27694	0.18105	0.3996	1793	83	0.52625
+rna	unit	expressed, identity 96 - 98%	observed_person	0.3475	0.18112	0.56858	1793	83	0.58949
+rna	unit	expressed, identity 98 - 99%	observed	0.15323	0.10804	0.20205	4546	103	0.39144
+rna	unit	expressed, identity 98 - 99%	within	0.14122	0.096659	0.18994	4546	103	0.37579
+rna	unit	expressed, identity 98 - 99%	shared	0.1151	0.071871	0.16012	4844	103	0.33927
+rna	unit	expressed, identity 98 - 99%	individual	0.032369	0.008488	0.055146	4546	103	0.17991
+rna	unit	expressed, identity 98 - 99%	share_shared	0.77079	0.61712	0.93256	4546	103	0.87795
+rna	unit	expressed, identity 98 - 99%	share_signal_single_person	0.92165	0.89157	0.94242	4546	103	0.96002
+rna	unit	expressed, identity 98 - 99%	between_people	0.06673	0.047273	0.083841	2969	103	0.25832
+rna	unit	expressed, identity 98 - 99%	ratio_people_to_copies	0.52962	0.30785	0.88384	2969	103	0.72775
+rna	unit	expressed, identity 98 - 99%	between_people_phase_matched	0.068575	0.045054	0.090928	1316	103	0.26187
+rna	unit	expressed, identity 98 - 99%	ratio_people_to_copies_phase_matched	0.46571	0.25374	0.91542	1316	103	0.68243
+rna	unit	expressed, identity 98 - 99%	between_people_owner	0.094631	0.069378	0.12807	4546	103	0.30762
+rna	unit	expressed, identity 98 - 99%	ratio_people_to_copies_owner	0.6701	0.40902	1.1161	4546	103	0.81859
+rna	unit	expressed, identity 98 - 99%	observed_person	0.16574	0.11457	0.21761	4546	103	0.40711
+rna	unit	expressed, identity 99 - 99.5%	observed	0.18344	0.081925	0.27672	1646	47	0.4283
+rna	unit	expressed, identity 99 - 99.5%	within	0.17057	0.070921	0.26101	1646	47	0.413
+rna	unit	expressed, identity 99 - 99.5%	shared	0.088666	0.04859	0.12703	1688	47	0.29777
+rna	unit	expressed, identity 99 - 99.5%	individual	0.082014	0.017778	0.15257	1646	47	0.28638
+rna	unit	expressed, identity 99 - 99.5%	share_shared	0.51918	0.3694	0.77482	1646	47	0.72054
+rna	unit	expressed, identity 99 - 99.5%	share_signal_single_person	0.92984	0.8649	0.94738	1646	47	0.96428
+rna	unit	expressed, identity 99 - 99.5%	between_people	0.11642	0.080435	0.1711	1008	47	0.3412
+rna	unit	expressed, identity 99 - 99.5%	ratio_people_to_copies	0.77844	0.445	3.868	1008	47	0.88229
+rna	unit	expressed, identity 99 - 99.5%	between_people_phase_matched	0.089835	0.027817	0.10751	320	47	0.29972
+rna	unit	expressed, identity 99 - 99.5%	ratio_people_to_copies_phase_matched	0.57739	0.50562	5.9069	320	47	0.75986
+rna	unit	expressed, identity 99 - 99.5%	between_people_owner	0.11544	0.070176	0.1677	1646	47	0.33976
+rna	unit	expressed, identity 99 - 99.5%	ratio_people_to_copies_owner	0.67678	0.38959	1.6063	1646	47	0.82267
+rna	unit	expressed, identity 99 - 99.5%	observed_person	0.15456	0.094346	0.20563	1646	47	0.39315
+rna	unit	expressed, identity >= 99.5%	observed	0.20008	0.091185	0.336	390	35	0.4473
+rna	unit	expressed, identity >= 99.5%	within	0.19027	0.082147	0.32482	390	35	0.43621
+rna	unit	expressed, identity >= 99.5%	shared	0.34379	0.079011	0.78951	424	35	0.58634
+rna	unit	expressed, identity >= 99.5%	individual	0.031891	-0.051381	0.11553	390	35	0.17858
+rna	unit	expressed, identity >= 99.5%	share_shared	0.83239	0.46516	1.3299	390	35	0.91236
+rna	unit	expressed, identity >= 99.5%	share_signal_single_person	0.95101	0.89896	0.97115	390	35	0.9752
+rna	unit	expressed, identity >= 99.5%	between_people	0.071732	0.03874	0.10308	281	35	0.26783
+rna	unit	expressed, identity >= 99.5%	ratio_people_to_copies	0.58779	0.36822	1.194	281	35	0.76667
+rna	unit	expressed, identity >= 99.5%	between_people_phase_matched	0.028754	0.0071944	0.065455	140	35	0.16957
+rna	unit	expressed, identity >= 99.5%	ratio_people_to_copies_phase_matched	0.27413	0.048466	1.2837	140	35	0.52357
+rna	unit	expressed, identity >= 99.5%	between_people_owner	0.11051	0.058693	0.16094	390	35	0.33243
+rna	unit	expressed, identity >= 99.5%	ratio_people_to_copies_owner	0.5808	0.29741	1.1261	390	35	0.7621
+rna	unit	expressed, identity >= 99.5%	observed_person	0.42297	0.1316	0.90474	390	35	0.65036
+rna	family	allelic	within	0.0012717	0.00060843	0.0021473	407147	1587	0.035661
+rna	family	allelic	observed	0.0023825	0.0015464	0.0033708	407147	1587	0.048811
+rna	family	normal pairs	within	0.044767	0.038929	0.050725	1115024	6728	0.21158
+rna	family	normal pairs	observed	0.045992	0.040089	0.051978	1115024	6728	0.21446

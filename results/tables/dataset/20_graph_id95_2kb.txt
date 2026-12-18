@@ -1,0 +1,15 @@
+setting: id95_2kb
+identity: 0.95
+length: 2000
+segments: 1728801
+locus_segments: 364917
+edges: 2457790
+families_before_bridges: 83328
+largest_before_bridges_frac: 0.02986261549184686
+families: 83328
+largest_family_frac: 0.02986261549184686
+top5_frac: [0.0299, 0.0117, 0.0108, 0.0096, 0.0092]
+masked_nodes: 0
+masked_bp_frac: 0.0
+masked_segments: 0
+singleton_families: 72306

@@ -1,0 +1,2 @@
+pair_uid	side	row_from	row_to	reason
+HG02717|AL00688|AL00688|allelic	A	14	37	step 17 read slice (homologous_worse stage 3 step 1) missed 4 primary reads (MAPQ 38-52) that start 6-13 kb upstream of HG02717.1 AL00688 and cover it; step 40 per-contig counts include them (depth +4 fibers)

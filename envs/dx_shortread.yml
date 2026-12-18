@@ -1,0 +1,15 @@
+# Release 5.0.0 short-read modalities (step 53): download (sra-tools), align (bowtie2: ATAC; STAR: RNA), count.
+name: dx_shortread
+channels: [conda-forge, bioconda]
+dependencies:
+  - python=3.11
+  - bowtie2=2.5.4
+  - star=2.7.11b
+  - samtools=1.21
+  - sra-tools=3.1.1
+  - pigz
+  - fastp=0.23.4
+  - numpy
+  - pandas
+  - pyarrow
+  - pysam

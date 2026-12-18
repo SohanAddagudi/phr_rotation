@@ -1,0 +1,32 @@
+iter6 rows 2,597,026 (= iter4's 2,597,026); pooled tier 621,216 rows, 201,913 units, 2,212 families; single tier (confident paralogs) 935,616 rows, 4,103 families
+1 pooled sums of 2,000 random units re-derived from bins_counts: max |difference| 0; label 1.2e-07; single-tier rows equal to iter4: True; *_ind equal to iter4: True; row order equal: True
+2 registration (paralogs): r(own single-person fraction of copy A, pooled fraction of the OTHER people) by cell shift
+   pooled rows (621,216): +0: 0.726  +1: 0.564  -1: 0.587  +2: 0.368  +4: 0.180  +8: 0.062
+3 registration (normal bins; 79.2% pooled): r(own haplotype's fraction, fraction pooled over the OTHER people) by bin shift
+   +0: 0.704  +1: 0.512  -1: 0.511  +2: 0.300  +4: 0.164  +8: 0.077
+4 matched normal pairs: 1,130,107 bins of 6,807 pairs; counterpart paralog bin pooled 40.9%; normal bins pooled over the same people 30.5% (not possible for 10.3%: not lifted or too few people)
+   pooled normal pair bins vs their paralog counterpart bins (standardised mean difference):
+     fibres (log)                 normal    5.788  paralog    5.791  smd -0.007
+     people                       normal   12.890  paralog   12.915  smd -0.007
+     haplotypes                   normal   19.041  paralog   19.179  smd -0.020
+     active (share)               normal    0.134  paralog    0.132  smd +0.004
+     FIRE level, pair mean        normal    0.713  paralog    0.756  smd -0.101
+     single tier: fibres (log)    normal    2.802  paralog    2.771  smd +0.103
+5 folds (trainer Fold): fit / validation / test pair rows; test pooled / pooled active; families fit / val / test
+   fold 0: 1,434,396 / 382,792 / 290,250; 70,738 / 10,230; 2791 / 1019 / 797; RNA share of test rows 0.90
+   fold 1: 1,273,530 / 461,023 / 382,792; 87,331 / 10,909; 2702 / 866 / 1019; RNA share of test rows 0.88
+   fold 2: 1,251,937 / 391,077 / 461,760; 148,788 / 18,917; 2854 / 890 / 867; RNA share of test rows 0.83
+   fold 3: 1,219,664 / 492,720 / 392,465; 106,825 / 14,130; 2980 / 746 / 893; RNA share of test rows 0.92
+   fold 4: 1,325,146 / 290,250 / 492,720; 161,202 / 19,343; 3091 / 797 / 746; RNA share of test rows 0.92
+6 replicate r of the copy difference, paralog test rows of all folds (1,433,945 rows)
+   FIRE pooled, active   : rows    73,529 units    23,923 families  1343  replicate r 0.438
+   FIRE pooled, all      : rows   574,884 units   186,227 families  1970  replicate r 0.077
+   FIRE single           : rows   859,061 units   859,061 families  3619  replicate r 0.029
+   FIRE all (hybrid)     : rows 1,433,945 units 1,045,288 families  4014  replicate r 0.033
+   RNA pooled            : rows   495,526 units   158,317 families  1892  replicate r 0.804
+   RNA single            : rows   780,079 units   759,917 families  3534  replicate r 0.906
+   RNA all (hybrid)      : rows 1,275,605 units   918,234 families  3887  replicate r 0.900
+   normal pairs pooled, active : rows    46,138 pairs  2,723  replicate r 0.851
+   normal pairs pooled, all    : rows   345,220 pairs  3,193  replicate r 0.571
+   normal pairs single         : rows   756,695 pairs  5,801  replicate r 0.145
+   normal pairs all            : rows 1,101,915 pairs  6,766  replicate r 0.227

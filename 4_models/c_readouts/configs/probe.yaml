@@ -1,0 +1,20 @@
+# The standard readout ("main model" of the talk) on a frozen embedding. As written: AlphaGenome.
+# Every key can be overridden on the command line (dotted.key=value), e.g. name=enformer-probe data.features=enformer
+name: ag-probe                 # run name: outputs <runs>/<subset>/<name>/
+seed: 4271                     # one seed per run; fold k uses seed + 1000 k
+folds: [0, 1, 2, 3, 4]         # outer folds (test fold k, nested validation fold k + 1)
+
+data:
+  features: ag                 # ag | enformer | enformer_lora (frozen embeddings, 512 whitened PCs; lib/bench.py FEATS)
+
+model:
+  hidden: [512, 256]           # readout: linear skip + MLP
+  dropout: 0.1
+  lam: 1.0                     # scale of the copy-difference r term (0: level loss only)
+
+train:
+  epochs: 30
+  epoch_units: 300000
+  batch: 1024
+  lr: 3.0e-4
+  weight_decay: 0.01

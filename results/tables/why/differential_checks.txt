@@ -1,0 +1,5 @@
+FIRE paired t-test under random sign flips (null), tested units: share with p < 0.05 = 0.0444, p < 0.01 = 0.0068, p < 0.001 = 0.00070 (real data: 0.1778, 0.0734, 0.02674)
+FIRE peak-level t-test under random sign flips (null): share with p < 0.05 = 0.0424, p < 0.01 = 0.0062 (real data: 0.1922, 0.0735); peaks 9,977, tested 9,977, median bins per peak 2
+RNA paired t-test under random sign flips (null), tested units: share with p < 0.05 = 0.0496, p < 0.01 = 0.0095 (real data: 0.5977, 0.4197)
+gene pairs (named RefSeq gene on at least one copy, RNA pooled): 1,450; expressed (>= 1 summed reads per million in a copy) outside immunoglobulin loci: 310; differentially expressed: 220 (71.0%); in 122 families
+expressed gene pairs with an open promoter (>= 3% of fibres in a copy) in the pooled tier: 68; Spearman r of the RNA log2 fold change with the promoter FIRE difference 0.428 (p = 0.00027); the more expressed copy has the more open promoter in 61.8% of them (72.5% of the 40 DE pairs)

@@ -1,0 +1,2 @@
+fire, paralog copies, between two people (unit weights): fibre halves of both people 2.2 [1.79, 2.67]; phase-matched 2; owner halves against the other people's levels (the estimator of the unique regions) 2.77 [2.19, 3.48]
+rna, paralog copies, between two people (unit weights): fibre halves of both people 0.00531 [0.00312, 0.00849]; phase-matched 0.00438; owner halves against the other people's levels (the estimator of the unique regions) 0.00573 [0.00392, 0.0079]

@@ -1,0 +1,33 @@
+group	level	n	tested	significant	called	share_called_of_tested	families_with_call	families_tested
+paralogs	FIRE, 128 bp units	201913	25657	839	692	0.0270	147	928
+paralogs	RNA, 128 bp units	199027	16346	8459	7313	0.4474	235	331
+paralogs	FIRE, peaks	9977	9977	311	208	0.0208	108	907
+paralogs	RNA, DE regions	1131	-1	-1	1131		235	-1
+SD	FIRE, 128 bp units	175536	21766	722	590	0.0271	138	894
+SD	RNA, 128 bp units	172650	14786	7578	6486	0.4387	226	320
+SD	FIRE, peaks	8601	8601	256	168	0.0195	100	874
+SD	RNA, DE regions	958	-1	-1	958		226	-1
+PHR	FIRE, 128 bp units	26377	3891	117	102	0.0262	11	46
+PHR	RNA, 128 bp units	26377	1560	881	827	0.5301	18	20
+PHR	FIRE, peaks	1376	1376	55	40	0.0291	10	45
+PHR	RNA, DE regions	173	-1	-1	173		18	-1
+identity < 96%	FIRE, 128 bp units	22718	2362	159	127	0.0538	36	238
+identity < 96%	RNA, 128 bp units	22689	1026	764	716	0.6979	54	62
+identity < 96%	FIRE, peaks	1021	1021	58	42	0.0411	26	230
+identity < 96%	RNA, DE regions	133	-1	-1	133		54	-1
+identity 96 - 98%	FIRE, 128 bp units	36393	4608	166	134	0.0291	51	301
+identity 96 - 98%	RNA, 128 bp units	36059	3022	1935	1766	0.5844	83	107
+identity 96 - 98%	FIRE, peaks	1869	1869	80	50	0.0268	38	290
+identity 96 - 98%	RNA, DE regions	288	-1	-1	288		83	-1
+identity 98 - 99%	FIRE, 128 bp units	70898	9536	418	355	0.0372	56	321
+identity 98 - 99%	RNA, 128 bp units	70501	7874	3802	3140	0.3988	104	140
+identity 98 - 99%	FIRE, peaks	3537	3537	132	93	0.0263	40	312
+identity 98 - 99%	RNA, DE regions	508	-1	-1	508		104	-1
+identity 99 - 99.5%	FIRE, 128 bp units	52968	6439	73	60	0.0093	29	239
+identity 99 - 99.5%	RNA, 128 bp units	52514	3367	1562	1374	0.4081	36	71
+identity 99 - 99.5%	FIRE, peaks	2482	2482	31	18	0.0073	17	234
+identity 99 - 99.5%	RNA, DE regions	157	-1	-1	157		36	-1
+identity >= 99.5%	FIRE, 128 bp units	18936	2712	23	16	0.0059	4	135
+identity >= 99.5%	RNA, 128 bp units	17264	1057	396	317	0.2999	22	52
+identity >= 99.5%	FIRE, peaks	1068	1068	10	5	0.0047	3	133
+identity >= 99.5%	RNA, DE regions	56	-1	-1	56		22	-1

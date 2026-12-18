@@ -1,0 +1,40 @@
+dataset 6.0.0, family version fam-6.0.0-id95_2kb (link: >= 95% identity over >= 2000 bp)
+people: 26; pairs: 607905; bins: 90268850; confident bins: 38646377; masked (bridge) bins: 0; leaking test bins: 5268050
+
+            definition  families  largest_bases_frac  largest_conf_frac  masked_bp_frac  max_fold_leak  median_fold_leak  min_families_with_hard_per_fold  min_units_with_hard_per_fold  max_fold_conf_share  min_families_per_fold  chosen
+v1 (as built, v1 data)       262                 NaN           0.761194             0.0            NaN               NaN                                1                           NaN                0.761                      1   False
+                 v1def     17183            0.654686           0.792898             0.0       0.161055          0.109599                                1                           1.0                0.793                      1   False
+              id90_2kb     12298            0.061248           0.118238             0.0       0.069281          0.049942                              484                         396.0                0.210                   2358   False
+              id95_2kb     16114            0.029863           0.085839             0.0       0.076628          0.067710                              585                         420.0                0.210                   2915    True
+              id95_5kb     17699            0.024373           0.073795             0.0       0.081345          0.067879                              674                         442.0                0.210                   3406   False
+              id98_5kb     25587            0.006922           0.015921             0.0       0.096185          0.090777                              845                         483.0                0.207                   4525   False
+
+            pairs  confident_bins  hard
+kind                                   
+AL_dup      84665      10520840.0   415
+AL_unique  191898       5352774.0   629
+PHR          8733       1030078.0   384
+PHR_SD      17622       1122185.0   436
+SD         304987      20620500.0  6294
+
+kind       id_tier  len_tier
+AL_dup     NaN      NaN         10520840
+AL_unique  NaN      NaN          5352774
+PHR        core     long         1006385
+                    short          13703
+           older    long             156
+                    short           9834
+PHR_SD     core     long         1017015
+                    short          56399
+           older    long           14148
+                    short          34623
+SD         core     long        15330377
+                    short         555727
+           older    long         4056265
+                    short         678131
+
+kind       allelic_tier
+AL_dup     allele          9456062
+           divergent       1064778
+AL_unique  allele          5277485
+           divergent         75289
